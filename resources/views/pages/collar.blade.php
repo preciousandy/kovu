@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'KOVU Smart Collar Kits & Pricing — 9 Emotions, 1 Smart Collar')
+@section('title', 'KOVU Smart Collar Kits — 9 Emotions, 1 Smart Collar')
 
 @section('content')
     {{-- 1. DARK FULL-WIDTH HERO WITH ANCHOR FILTER PILLS (SpiritDog Catalog Architecture) --}}
@@ -14,10 +14,10 @@
                 Jump straight to your kit:
             </div>
             <div class="anchor-pills">
-                <a href="#kovu-collar" class="anchor-pill">KOVU Smart Collar ($199)</a>
-                <a href="#kovu-pro-bundle" class="anchor-pill">Collar + 1-Year Pro AI ($279)</a>
-                <a href="#family-pack" class="anchor-pill">Multi-Dog Family Pack ($359)</a>
-                <a href="#clinic-bundle" class="anchor-pill">Trainer &amp; Vet Bundle ($549)</a>
+                <a href="#kovu-collar" class="anchor-pill">KOVU Smart Collar</a>
+                <a href="#kovu-pro-bundle" class="anchor-pill">Collar + 1-Year Pro AI</a>
+                <a href="#family-pack" class="anchor-pill">Multi-Dog Family Pack</a>
+                <a href="#clinic-bundle" class="anchor-pill">Trainer &amp; Vet Bundle</a>
                 <a href="#specs" class="anchor-pill">Hardware Specs</a>
             </div>
         </div>
@@ -35,8 +35,7 @@
 
                         <div>
                             <span class="guarantee-pill">30-DAY MONEY BACK GUARANTEE &middot; {{ $pkg['tag'] }}</span>
-                            <h2 style="font-size: clamp(1.6rem, 2.5vw, 2.15rem); margin-bottom: 6px;">{{ $pkg['title'] }}</h2>
-                            <div class="catalog-price">{{ $pkg['price'] }}</div>
+                            <h2 style="font-size: clamp(1.6rem, 2.5vw, 2.15rem); margin-bottom: 12px;">{{ $pkg['title'] }}</h2>
                             <p>{{ $pkg['summary'] }}</p>
 
                             <ul class="triad-list">

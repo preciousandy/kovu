@@ -319,7 +319,6 @@
                     <article class="kit-card">
                         <div class="kit-card__media">
                             <img src="{{ asset(ltrim($pkg['image'], '/')) }}" alt="{{ $pkg['title'] }}" onerror="this.src='{{ asset('images/kovu-poster.jpg') }}'">
-                            <span class="price-badge">{{ $pkg['price'] }}</span>
                         </div>
                         <div class="kit-card__body">
                             <span class="kit-card__tag">{{ $pkg['tag'] }}</span>
@@ -383,71 +382,8 @@
         </div>
     </section>
 
-    {{-- 9. INTERACTIVE VALUE CALCULATOR (Warm Biscuit bg) --}}
-    <section class="section section--tint" id="calculator">
-        <div class="container">
-            <div class="center center-narrow">
-                <span class="eyebrow">DO THE MATH</span>
-                <h2>Wondering if a KOVU Smart Collar is worth it?</h2>
-                <p>Compare the annual cost of trial-and-error behaviour consultations against 24/7 AI emotional insights with KOVU.</p>
-            </div>
-
-            <div class="calc-card">
-                <div class="calc-form">
-                    <div class="field-group">
-                        <label for="calcDogs">How many dogs do you have?</label>
-                        <select id="calcDogs" class="field-input">
-                            <option value="1" selected>1 Dog</option>
-                            <option value="2">2 Dogs</option>
-                            <option value="3">3 Dogs</option>
-                        </select>
-                    </div>
-
-                    <div class="field-group">
-                        <label for="calcSessions">Private behaviour / vet stress visits per year</label>
-                        <input id="calcSessions" type="number" min="1" max="50" value="8" class="field-input">
-                    </div>
-
-                    <div class="field-group">
-                        <label for="calcRate">Average cost per session ($)</label>
-                        <input id="calcRate" type="number" min="40" max="400" value="115" class="field-input">
-                    </div>
-
-                    <button type="button" id="calcSubmit" class="btn btn--primary" style="width: 100%;">Calculate Savings &rarr;</button>
-                </div>
-
-                <div class="calc-results">
-                    <h3>Estimated Annual Value</h3>
-                    <table class="calc-table">
-                        <tr>
-                            <td>Traditional trial-and-error visits</td>
-                            <td id="resTraditional">$920</td>
-                        </tr>
-                        <tr>
-                            <td>KOVU Smart Collar (one-time)</td>
-                            <td id="resKovu">$199</td>
-                        </tr>
-                    </table>
-
-                    <div class="calc-highlight">
-                        <div class="calc-box">
-                            <span>Estimated Savings</span>
-                            <strong id="resSaved">$721</strong>
-                        </div>
-                        <div class="calc-box">
-                            <span>Time Saved</span>
-                            <strong id="resHours">16 hrs/yr</strong>
-                        </div>
-                    </div>
-
-                    <a href="{{ route('collar') }}" class="btn btn--primary" style="width: 100%;">Get Started with KOVU &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    {{-- 10. KOVU IN ACTION VISUAL GALLERY (All 6 Brand Visuals) --}}
-    <section class="section center">
+    {{-- 9. KOVU IN ACTION VISUAL GALLERY (All 6 Brand Visuals) --}}
+    <section class="section section--tint center">
         <div class="container">
             <div class="center-narrow">
                 <span class="eyebrow">JOIN THE KOVU MOVEMENT</span>
@@ -519,8 +455,8 @@
         </div>
     </section>
 
-    {{-- 11. PRESS LOGOS BAR (Warm Biscuit bg) --}}
-    <section class="section section--tint center" style="padding: 68px 0;">
+    {{-- 10. PRESS LOGOS BAR (White bg) --}}
+    <section class="section center" style="padding: 68px 0;">
         <div class="container">
             <h2 style="font-size: 1.65rem; margin-bottom: 8px;">As featured in:</h2>
             <div class="press-logos">
@@ -540,7 +476,7 @@
             <div class="cta-banner center">
                 <span class="eyebrow" style="color: #F2B33D;">100% FREE · INSTANT DOWNLOAD</span>
                 <h2>Get the FREE 9-Emotions Body Language Guide</h2>
-                <p class="center-narrow">Learn the visual cues behind all 9 canine emotions — plus receive $25 off your first KOVU Smart Collar. No spam, unsubscribe anytime.</p>
+                <p class="center-narrow">Learn the visual cues behind all 9 canine emotions and get early access to KOVU Smart Collar updates. No spam, unsubscribe anytime.</p>
 
                 @if(session('lead_success'))
                     <div class="alert-success" style="max-width: 760px; margin: 22px auto 0; text-align: left;">
@@ -567,7 +503,7 @@
                         <option value="Track health & wellness">Goal: Health &amp; Wellness</option>
                     </select>
                     <div style="grid-column: 1 / -1; margin-top: 8px;">
-                        <button type="submit" class="btn btn--primary">Send My Free Guide &amp; $25 Code &rarr;</button>
+                        <button type="submit" class="btn btn--primary">Send My Free Guide &rarr;</button>
                     </div>
                 </form>
             </div>

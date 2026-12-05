@@ -100,7 +100,6 @@ class PageController extends Controller
                 'id' => 'kovu-collar',
                 'tag' => 'MOST POPULAR',
                 'title' => 'KOVU Smart Collar',
-                'price' => '$199',
                 'image' => '/img/5807837047933309625.jpg',
                 'summary' => 'Our flagship lightweight AI smart collar with IP68 waterproofing, heart-rate & body-temp monitoring, and real-time 9-emotion decoding.',
                 'best_for' => 'Everyday dog parents who want instant emotional clarity and daily wellness summaries.',
@@ -111,7 +110,6 @@ class PageController extends Controller
                 'id' => 'kovu-pro-bundle',
                 'tag' => 'BEST VALUE',
                 'title' => 'KOVU Collar + 1-Year Pro AI',
-                'price' => '$279',
                 'image' => '/img/5807837047933309628.jpg',
                 'summary' => 'Pair the KOVU Smart Collar with a full year of deep behavioural trend analytics, trigger heatmaps, and personalised insights.',
                 'best_for' => 'Reactive, rescue, or sensitive dogs who benefit from long-term trigger & stress trend tracking.',
@@ -120,9 +118,8 @@ class PageController extends Controller
             ],
             [
                 'id' => 'family-pack',
-                'tag' => 'SAVE $39',
+                'tag' => 'MULTI-DOG PACK',
                 'title' => 'Multi-Dog Family Pack (2 Collars)',
-                'price' => '$359',
                 'image' => '/img/5807837047933309627.jpg',
                 'summary' => 'Track two dogs side by side in one unified KOVU app dashboard — see how their moods influence each other all day.',
                 'best_for' => 'Multi-dog households managing play energy, resource tension, or introducing a new pup.',
@@ -133,7 +130,6 @@ class PageController extends Controller
                 'id' => 'clinic-bundle',
                 'tag' => 'PRO & CLINICS',
                 'title' => 'KOVU Trainer & Vet Bundle',
-                'price' => '$549',
                 'image' => '/img/5807837047933309629.jpg',
                 'summary' => 'Built for certified dog trainers, behaviourists, and veterinary clinics monitoring multiple client dogs with clinical precision.',
                 'best_for' => 'Dog trainers, board-and-train facilities, shelters, and fear-free veterinary practices.',
@@ -191,7 +187,7 @@ class PageController extends Controller
 
         return back()->with(
             'lead_success',
-            "Thanks, {$validated['first_name']}! We've sent the Free Dog Body Language Guide & \$25 KOVU welcome code for {$validated['dog_name']} to {$validated['email']}."
+            "Thanks, {$validated['first_name']}! We've sent the Free Dog Body Language Guide for {$validated['dog_name']} to {$validated['email']}."
         );
     }
 

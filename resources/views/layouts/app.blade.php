@@ -31,10 +31,10 @@
                     </a>
                     <div class="nav-dropdown">
                         <a href="{{ route('collar') }}">All Collar Kits</a>
-                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Collar ($199)</a>
-                        <a href="{{ route('collar') }}#kovu-pro-bundle">Collar + 1-Year Pro AI ($279)</a>
-                        <a href="{{ route('collar') }}#family-pack">Multi-Dog Family Pack ($359)</a>
-                        <a href="{{ route('collar') }}#clinic-bundle">Trainer &amp; Vet Bundle ($549)</a>
+                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Collar</a>
+                        <a href="{{ route('collar') }}#kovu-pro-bundle">Collar + 1-Year Pro AI</a>
+                        <a href="{{ route('collar') }}#family-pack">Multi-Dog Family Pack</a>
+                        <a href="{{ route('collar') }}#clinic-bundle">Trainer &amp; Vet Bundle</a>
                     </div>
                 </div>
 
@@ -118,7 +118,6 @@
                     <ul>
                         <li><a href="{{ route('collar') }}">KOVU Smart Collar</a></li>
                         <li><a href="{{ route('emotions') }}">9 Decoded Emotions</a></li>
-                        <li><a href="{{ route('home') }}#calculator">Value Calculator</a></li>
                         <li><a href="{{ route('home') }}#free-guide">Free Body Language Guide</a></li>
                     </ul>
                 </div>

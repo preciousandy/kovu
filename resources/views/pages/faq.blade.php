@@ -109,7 +109,7 @@
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        Live emotion tracking and Today's Summary are included free with every KOVU Smart Collar. Optional KOVU Pro AI ($7.99/mo, or bundled for a full year in our Pro Kit) unlocks multi-month behavioural trend heatmaps and vet-ready PDF reports.
+                        Live emotion tracking and Today's Summary are included with every KOVU Smart Collar. Optional KOVU Pro AI unlocks multi-month behavioural trend heatmaps and vet-ready PDF reports.
                     </div>
                 </div>
 
