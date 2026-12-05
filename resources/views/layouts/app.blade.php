@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@yield('title', 'KOVU — AI Smart Dog Collar | Understand. Protect. Connect.')</title>
+    <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your dog\'s body language across 9 distinct emotions in real time. Understand. Protect. Connect.')">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ asset('css/kovu.css') }}">
+</head>
+<body>
+    {{-- Sticky White Header (SpiritDog Architecture) --}}
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="{{ route('home') }}" class="brand-logo" aria-label="KOVU Home">
+                <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="10" fill="#232E3A"/>
+                    <path d="M11 10H16.5V18.2L24.5 10H31L22.2 19.3L31.5 30H24.8L18.2 22.3L16.5 24.1V30H11V10Z" fill="#E8722A"/>
+                </svg>
+                <span>KOVU</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main Navigation">
+                <div class="nav-item">
+                    <a href="{{ route('collar') }}" class="nav-link {{ request()->routeIs('collar') ? 'is-active' : '' }}">
+                        Smart Collar
+                        <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+                    </a>
+                    <div class="nav-dropdown">
+                        <a href="{{ route('collar') }}">All Collar Kits</a>
+                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Collar ($199)</a>
+                        <a href="{{ route('collar') }}#kovu-pro-bundle">Collar + 1-Year Pro AI ($279)</a>
+                        <a href="{{ route('collar') }}#family-pack">Multi-Dog Family Pack ($359)</a>
+                        <a href="{{ route('collar') }}#clinic-bundle">Trainer &amp; Vet Bundle ($549)</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <a href="{{ route('emotions') }}" class="nav-link {{ request()->routeIs('emotions') ? 'is-active' : '' }}">
+                        9 Emotions
+                    </a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="{{ route('about') }}" class="nav-link {{ request()->routeIs('about', 'contact') ? 'is-active' : '' }}">
+                        About Us
+                        <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+                    </a>
+                    <div class="nav-dropdown">
+                        <a href="{{ route('about') }}">Our Story &amp; Science</a>
+                        <a href="{{ route('faq') }}">Frequently Asked Questions</a>
+                        <a href="{{ route('home') }}#reviews">Owner Testimonials</a>
+                        <a href="{{ route('contact') }}">Contact KOVU</a>
+                    </div>
+                </div>
+
+                <div class="nav-item">
+                    <a href="{{ route('faq') }}" class="nav-link {{ request()->routeIs('faq') ? 'is-active' : '' }}">
+                        FAQ
+                    </a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <a href="{{ route('collar') }}" class="btn btn--primary btn--sm">Order KOVU</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    {{-- Mobile Drawer --}}
+    <div class="mobile-drawer" id="mobileDrawer">
+        <a href="{{ route('home') }}">Home</a>
+        <a href="{{ route('collar') }}">Smart Collar Kits</a>
+        <a href="{{ route('emotions') }}">9 Decoded Emotions</a>
+        <a href="{{ route('about') }}">About KOVU</a>
+        <a href="{{ route('faq') }}">Frequently Asked Questions</a>
+        <a href="{{ route('contact') }}">Contact Us</a>
+        <div style="margin-top: 18px;">
+            <a href="{{ route('collar') }}" class="btn btn--primary" style="width: 100%; border: none; color: #fff;">Order KOVU Collar &rarr;</a>
+        </div>
+    </div>
+
+    <main>
+        @yield('content')
+    </main>
+
+    {{-- Deep Slate-Navy Footer (SpiritDog Architecture) --}}
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 14px;">
+                        <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="10" fill="rgba(255,255,255,0.1)"/>
+                            <path d="M11 10H16.5V18.2L24.5 10H31L22.2 19.3L31.5 30H24.8L18.2 22.3L16.5 24.1V30H11V10Z" fill="#E8722A"/>
+                        </svg>
+                        <span>KOVU</span>
+                    </a>
+                    <p style="font-size: 0.94rem; color: rgba(255,255,255,0.75); max-width: 300px;">
+                        <strong style="color: #F2B33D;">UNDERSTAND. PROTECT. CONNECT.</strong><br>
+                        AI that cares — decoding your dog's body language across 9 real-time emotions so you can protect their well-being.
+                    </p>
+                    <div class="social-row">
+                        <a href="{{ route('contact') }}" class="social-btn" aria-label="Instagram">IG</a>
+                        <a href="{{ route('contact') }}" class="social-btn" aria-label="YouTube">YT</a>
+                        <a href="{{ route('contact') }}" class="social-btn" aria-label="Facebook">FB</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="{{ route('collar') }}">KOVU Smart Collar</a></li>
+                        <li><a href="{{ route('emotions') }}">9 Decoded Emotions</a></li>
+                        <li><a href="{{ route('home') }}#calculator">Value Calculator</a></li>
+                        <li><a href="{{ route('home') }}#free-guide">Free Body Language Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>About KOVU</h4>
+                    <ul>
+                        <li><a href="{{ route('about') }}">Our Story &amp; Science</a></li>
+                        <li><a href="{{ route('home') }}#reviews">Customer Stories</a></li>
+                        <li><a href="{{ route('faq') }}">Frequently Asked Questions</a></li>
+                        <li><a href="{{ route('contact') }}">Contact Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="mailto:hello@kovu.com">hello@kovu.com</a></li>
+                        <li><a href="tel:+18005550194">+1 (800) 555-0194</a></li>
+                        <li style="color: rgba(255,255,255,0.62); font-size: 0.9rem;">Mon–Fri, 9am–6pm EST</li>
+                        <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovu.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; {{ date('Y') }} KOVU Technologies Inc. All rights reserved.</span>
+                <div class="footer-legal">
+                    <a href="{{ route('faq') }}">30-Day Guarantee</a>
+                    <a href="{{ route('faq') }}">Privacy Policy</a>
+                    <a href="{{ route('faq') }}">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ asset('js/kovu.js') }}"></script>
+</body>
+</html>
+
