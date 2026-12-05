@@ -20,7 +20,7 @@
 
                     <div class="btn-group">
                         <a href="mailto:hello@kovu.com" class="btn btn--primary">Email hello@kovu.com &rarr;</a>
-                        <a href="tel:+18005550194" class="btn btn--outline">+1 (800) 555-0194</a>
+                        <a href="tel:+447301546119" class="btn btn--outline">+44 7301546119</a>
                     </div>
                 </div>
 
@@ -47,21 +47,24 @@
         <div class="container">
             <div class="contact-methods">
                 <div class="method-card">
-                    <span class="story-tag">HEADQUARTERS</span>
-                    <h3>KOVU Canine AI Lab</h3>
-                    <p style="margin: 0;">410 Innovation Way, Suite 220<br>Austin, TX 78701, United States</p>
+                    <span class="story-tag">SOCIAL MEDIA</span>
+                    <h3>Follow KOVU</h3>
+                    <p style="margin: 0;">
+                        Instagram: <a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer" style="color: var(--kv-ember); font-weight: 700;">@kovu_005</a><br>
+                        TikTok: <a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer" style="color: var(--kv-ember); font-weight: 700;">@Kovu_005</a>
+                    </p>
                 </div>
 
                 <div class="method-card">
                     <span class="story-tag">EMAIL US</span>
-                    <h3>hello@kovu.com</h3>
+                    <h3><a href="mailto:hello@kovu.com">hello@kovu.com</a></h3>
                     <p style="margin: 0;">For sizing help, pre-orders, trainer partnerships, and press inquiries. Replies within 24 hours.</p>
                 </div>
 
                 <div class="method-card">
                     <span class="story-tag">PHONE SUPPORT</span>
-                    <h3>+1 (800) 555-0194</h3>
-                    <p style="margin: 0;">Speak directly with a KOVU care specialist Monday through Friday, 9:00am – 6:00pm EST.</p>
+                    <h3><a href="tel:+447301546119">+44 7301546119</a></h3>
+                    <p style="margin: 0;">Call or message a KOVU care specialist directly for sizing, orders, and support.</p>
                 </div>
             </div>
         </div>

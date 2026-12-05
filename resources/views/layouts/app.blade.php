@@ -107,9 +107,8 @@
                         AI that cares — decoding your dog's body language across 9 real-time emotions so you can protect their well-being.
                     </p>
                     <div class="social-row">
-                        <a href="{{ route('contact') }}" class="social-btn" aria-label="Instagram">IG</a>
-                        <a href="{{ route('contact') }}" class="social-btn" aria-label="YouTube">YT</a>
-                        <a href="{{ route('contact') }}" class="social-btn" aria-label="Facebook">FB</a>
+                        <a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Instagram (@kovu_005)" title="Instagram: @kovu_005">IG</a>
+                        <a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU TikTok (@Kovu_005)" title="TikTok: @Kovu_005">TT</a>
                     </div>
                 </div>
 
@@ -136,8 +135,9 @@
                     <h4>Contact Us</h4>
                     <ul>
                         <li><a href="mailto:hello@kovu.com">hello@kovu.com</a></li>
-                        <li><a href="tel:+18005550194">+1 (800) 555-0194</a></li>
-                        <li style="color: rgba(255,255,255,0.62); font-size: 0.9rem;">Mon–Fri, 9am–6pm EST</li>
+                        <li><a href="tel:+447301546119">+44 7301546119</a></li>
+                        <li><a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer">Instagram: @kovu_005</a></li>
+                        <li><a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovu_005</a></li>
                         <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovu.com</li>
                     </ul>
                 </div>
