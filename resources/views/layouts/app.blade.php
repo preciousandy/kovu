@@ -6,15 +6,23 @@
     <title>@yield('title', 'KOVU — AI Smart Pet Collar for Dogs & Cats | Understand. Protect. Connect.')</title>
     <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time. Understand. Protect. Connect.')">
 
-    <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}">
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}?v=2">
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}?v=2">
     <meta name="theme-color" content="#000000">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ asset('css/kovu.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/kovu.css') }}?v={{ filemtime(public_path('css/kovu.css')) }}">
+    <style>
+        /* Critical inline styles so preloader & logos never render unstyled even under aggressive CDN caching */
+        .kovu-preloader{position:fixed;inset:0;z-index:9999;background:#000;display:flex;align-items:center;justify-content:center;padding:24px;opacity:1;visibility:visible;transition:opacity .55s cubic-bezier(.22,1,.36,1),visibility .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+        .kovu-preloader.is-hidden{opacity:0;visibility:hidden;transform:scale(1.03);pointer-events:none}
+        .kovu-preloader__logo{width:min(340px,74vw);height:auto;display:block}
+        .brand-logo__img{height:44px;max-height:44px;width:auto;display:block;object-fit:contain}
+        .brand-logo__img--footer{height:52px;max-height:52px}
+    </style>
 </head>
 <body>
     {{-- KOVU Brand Preloader --}}
@@ -170,7 +178,11 @@
         </div>
     </footer>
 
-    <script src="{{ asset('js/kovu.js') }}"></script>
+    <script src="{{ asset('js/kovu.js') }}?v={{ filemtime(public_path('js/kovu.js')) }}"></script>
+    <script>
+        /* Safety fallback: ensure preloader always dismisses even if external JS is delayed */
+        setTimeout(function(){var p=document.getElementById('kovuPreloader');if(p&&!p.classList.contains('is-hidden')){p.classList.add('is-hidden');setTimeout(function(){if(p&&p.parentNode)p.parentNode.removeChild(p);},600);}},2600);
+    </script>
 </body>
 </html>
 

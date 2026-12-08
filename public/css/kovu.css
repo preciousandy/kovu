@@ -434,6 +434,7 @@ p {
   font-weight: 600;
   color: var(--kv-ink);
   padding: 10px 2px;
+  white-space: nowrap;
   transition: color 0.16s ease;
 }
 
