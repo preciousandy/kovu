@@ -16,7 +16,7 @@
                 <div>
                     <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
                     <h1>Reach <span class="wavy">our team!</span></h1>
-                    <p>Have a question about collar sizing, multi-dog discounts, trainer clinics, or your order? Our human support team replies within 1 business day.</p>
+                    <p>Have a question about dog or cat collar sizing, breakaway straps, multi-pet packs, vet clinics, or your order? Our human support team replies within 1 business day.</p>
 
                     <div class="btn-group">
                         <a href="mailto:hello@kovu.com" class="btn btn--primary">Email hello@kovu.com &rarr;</a>
@@ -86,7 +86,7 @@
             <div class="contact-form-card">
                 <div class="center" style="margin-bottom: 28px;">
                     <span class="eyebrow">SEND A MESSAGE</span>
-                    <h2>Tell us about you &amp; your dog.</h2>
+                    <h2>Tell us about you &amp; your pets.</h2>
                 </div>
 
                 @if(session('contact_success'))
@@ -119,8 +119,8 @@
                         <label for="topic">How can we help?</label>
                         <select id="topic" name="topic" class="field-input" required>
                             <option value="Order & Pre-Order Inquiry" {{ request('kit') ? 'selected' : '' }}>Order / Pre-Order KOVU Collar</option>
-                            <option value="Collar Sizing Help">Collar Sizing &amp; Breed Fit</option>
-                            <option value="Trainer or Vet Clinic Bundle">Trainer / Vet Clinic Partnership</option>
+                            <option value="Dog & Cat Collar Sizing Help">Dog &amp; Cat Collar Sizing Help</option>
+                            <option value="Vet or Behaviourist Clinic Bundle">Vet / Behaviourist Clinic Partnership</option>
                             <option value="Returns & 30-Day Guarantee">Returns &amp; 30-Day Guarantee</option>
                             <option value="General Question">General Question</option>
                         </select>
@@ -128,7 +128,7 @@
 
                     <div class="field-group">
                         <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" class="field-input" placeholder="Share your dog's breed, weight, or any questions you have..." required>{{ old('message') ?: (request('kit') ? 'Hi KOVU team, I would like to order the ' . request('kit') . ' kit for my dog!' : '') }}</textarea>
+                        <textarea id="message" name="message" rows="5" class="field-input" placeholder="Share your dog or cat's breed, weight, or any questions you have..." required>{{ old('message') ?: (request('kit') ? 'Hi KOVU team, I would like to order the ' . request('kit') . ' kit for my pet!' : '') }}</textarea>
                     </div>
 
                     <button type="submit" class="btn btn--primary" style="width: 100%;">Send Message &rarr;</button>
@@ -148,14 +148,14 @@
             <div class="story-grid">
                 <div class="story-card">
                     <span class="story-tag">SIZING</span>
-                    <h3>Unsure between Small, Medium, or Large?</h3>
-                    <p style="margin: 0;">Send us your dog's neck measurement and weight — we'll recommend the exact strap size, and free size exchanges are always included.</p>
+                    <h3>Unsure between Cat Breakaway or Dog S/M/L?</h3>
+                    <p style="margin: 0;">Send us your dog or cat's neck measurement and weight — we'll recommend the exact strap size, and free size exchanges are always included.</p>
                 </div>
 
                 <div class="story-card">
-                    <span class="story-tag">MULTI-DOG HOMES</span>
-                    <h3>Have 2 or more dogs?</h3>
-                    <p style="margin: 0;">One KOVU account tracks up to 5 dogs simultaneously with individual emotion baselines and side-by-side daily timelines.</p>
+                    <span class="story-tag">MULTI-PET HOMES</span>
+                    <h3>Have dogs, cats, or both?</h3>
+                    <p style="margin: 0;">One KOVU account tracks up to 5 pets simultaneously with species-tuned dog &amp; cat emotion baselines and side-by-side daily timelines.</p>
                 </div>
 
                 <div class="story-card">

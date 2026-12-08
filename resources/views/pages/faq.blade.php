@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Frequently Asked Questions — KOVU Smart Collar')
+@section('title', 'Frequently Asked Questions — KOVU Smart Pet Collar for Dogs & Cats')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT (SpiritDog FAQ Architecture) --}}
@@ -16,7 +16,7 @@
                 <div>
                     <span class="eyebrow">BEFORE YOU START</span>
                     <h1>Frequently asked <span class="wavy">questions.</span></h1>
-                    <p>Everything you need to know about KOVU's 9-emotion AI accuracy, collar sizing, battery life, waterproof rating, and our 30-day guarantee.</p>
+                    <p>Everything you need to know about KOVU's 9-emotion AI accuracy for dogs and cats, breakaway cat safety straps, collar sizing, battery life, IP68 waterproofing, and our 30-day guarantee.</p>
 
                     <div class="btn-group">
                         <a href="{{ route('collar') }}" class="btn btn--primary">Explore KOVU Kits &rarr;</a>
@@ -48,18 +48,28 @@
             <aside class="faq-sidebar">
                 <span class="eyebrow">NEED MORE HELP?</span>
                 <h3>Still have questions?</h3>
-                <p style="font-size: 0.95rem;">Our dog-loving support team responds within 1 business day — whether you're picking a size or setting up a multi-dog household.</p>
+                <p style="font-size: 0.95rem;">Our pet-loving support team responds within 1 business day — whether you're picking a dog or cat size or setting up a multi-pet household.</p>
                 <a href="{{ route('contact') }}" class="btn btn--primary" style="width: 100%; margin-top: 8px;">Contact KOVU &rarr;</a>
             </aside>
 
             <div class="accordion">
                 <div class="accordion-item is-open">
                     <button type="button" class="accordion-trigger">
-                        <span>How accurately does KOVU decode my dog's 9 emotions?</span>
+                        <span>Does KOVU work for cats as well as dogs?</span>
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        KOVU achieves 90%–95% validated confidence across all 9 emotions (Please, Let's Play, I Like You, Scared, Alert, Defensive, De-Stress, Comfortable, and Needs Space). During the first 48 hours, KOVU also calibrates to your individual dog's resting heart rate and gait for even sharper personal accuracy.
+                        Yes! KOVU is built for pets — especially dogs and cats. Our app lets you select a canine or feline AI profile so the collar decodes species-specific cues (like feline slow blinks, crouched stress, and purring rest alongside canine play bows, ear posture, and tail cadence). For cats, we include an ultra-lightweight safety breakaway strap.
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button type="button" class="accordion-trigger">
+                        <span>How accurately does KOVU decode my pet's 9 emotions?</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-body">
+                        KOVU achieves 90%–95% validated confidence across all 9 emotions (Please, Let's Play, I Like You, Scared, Alert, Defensive, De-Stress, Comfortable, and Needs Space). During the first 48 hours, KOVU also calibrates to your individual dog or cat's resting heart rate and gait for even sharper personal accuracy.
                     </div>
                 </div>
 
@@ -75,11 +85,11 @@
 
                 <div class="accordion-item">
                     <button type="button" class="accordion-trigger">
-                        <span>What dog sizes and breeds does KOVU fit?</span>
+                        <span>What pet sizes and breeds does KOVU fit?</span>
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        KOVU comes in three adjustable strap sizes — Small (8–22 lbs), Medium (22–55 lbs), and Large (55–140+ lbs). The ultra-light 38g sensor pod sits comfortably on both short-haired and thick double-coated breeds like German Shepherds and Golden Retrievers.
+                        KOVU comes in four adjustable strap options — Cat Breakaway (6–20 lbs with quick-release safety clasp), Small Dog (8–22 lbs), Medium Dog (22–55 lbs), and Large Dog (55–140+ lbs). The ultra-light sensor pod sits comfortably on both short-haired and thick-coated cats and dogs.
                     </div>
                 </div>
 

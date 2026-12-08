@@ -22,10 +22,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const dots = document.querySelectorAll('.hero-dot');
   if (rotatorEl && dots.length) {
     const slides = [
-      'Wish you knew if your dog is stressed, anxious, or just excited?',
-      'Want to catch early signs of discomfort before your dog reacts?',
-      'Curious how your dog really feels when you leave for work?',
-      'Ready to turn daily body language into a stronger, calmer bond?'
+      'Wish you knew if your dog or cat is stressed, anxious, or just excited?',
+      'Want to catch early signs of discomfort before your pet hides or reacts?',
+      'Curious how your dog or cat really feels while you are away from home?',
+      'Ready to turn daily pet body language into a stronger, calmer bond?'
     ];
     let current = 0;
     let timer = null;

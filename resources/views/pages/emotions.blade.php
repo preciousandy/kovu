@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', '9 Decoded Dog Emotions — How KOVU AI Works')
+@section('title', '9 Decoded Pet Emotions for Dogs & Cats — How KOVU AI Works')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT --}}
@@ -14,10 +14,10 @@
 
             <div class="hero-grid">
                 <div>
-                    <span class="eyebrow">9 EMOTIONS · 1 SMART COLLAR</span>
+                    <span class="eyebrow">9 EMOTIONS · 1 SMART COLLAR · DOGS &amp; CATS</span>
                     <h1>Every subtle signal, <span class="wavy">decoded</span> in real time.</h1>
-                    <p class="hero-subheadline">From joyful play bows to early stress cues.</p>
-                    <p>KOVU fuses 9-axis posture kinematics, tail &amp; head cadence, and biometric heart-rate variability to classify 9 core canine emotional states with 90%–95% confidence.</p>
+                    <p class="hero-subheadline">From dog play bows to cat slow blinks and early stress cues.</p>
+                    <p>KOVU fuses 9-axis posture kinematics, movement cadence, and biometric heart-rate variability to classify 9 core canine and feline emotional states with 90%–95% confidence.</p>
 
                     <div class="btn-group">
                         <a href="{{ route('collar') }}" class="btn btn--primary">Order KOVU Collar &rarr;</a>
@@ -41,7 +41,7 @@
             <div class="center-narrow">
                 <span class="eyebrow">THE KOVU EMOTION SPECTRUM</span>
                 <h2>The 9 emotions KOVU recognizes.</h2>
-                <p>Each prediction comes with a live confidence percentage and practical tips tailored to your dog's current state.</p>
+                <p>Each prediction comes with a live confidence percentage and practical tips tailored to your dog or cat's current state.</p>
             </div>
 
             <div class="emotions-grid">
@@ -76,19 +76,19 @@
                 <div class="pillar-card">
                     <span class="story-tag">STEP 01 · SENSE</span>
                     <h3>Passive biometric capture</h3>
-                    <p style="margin: 0;">Micro-accelerometers, gyroscopes, and optical pulse sensors read your dog's posture shifts and heart-rate variability gently through the fur.</p>
+                    <p style="margin: 0;">Micro-accelerometers, gyroscopes, and optical pulse sensors read your dog or cat's posture shifts, body temperature, and heart-rate variability gently through the fur.</p>
                 </div>
 
                 <div class="pillar-card">
                     <span class="story-tag">STEP 02 · DECODE</span>
                     <h3>On-collar AI classification</h3>
-                    <p style="margin: 0;">Our neural model compares live movement and autonomic signatures against 50,000+ hours of ethologist-labelled canine states.</p>
+                    <p style="margin: 0;">Our species-tuned neural model compares live movement and autonomic signatures against 50,000+ hours of ethologist-labelled canine and feline states.</p>
                 </div>
 
                 <div class="pillar-card">
                     <span class="story-tag">STEP 03 · GUIDE</span>
                     <h3>Actionable app insights</h3>
-                    <p style="margin: 0;">See your dog's Current Emotion, Today's Summary breakdown, and personalised tips to support calm, happy days.</p>
+                    <p style="margin: 0;">See your pet's Current Emotion, Today's Summary breakdown, and personalised tips to support calm, happy days for dogs and cats alike.</p>
                 </div>
             </div>
         </div>

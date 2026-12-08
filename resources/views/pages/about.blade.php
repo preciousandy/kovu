@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'About KOVU — Our Story, Mission & Canine AI Science')
+@section('title', 'About KOVU — Our Story, Mission & Pet AI Science for Dogs & Cats')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT (SpiritDog About Page Architecture) --}}
@@ -15,9 +15,9 @@
             <div class="hero-grid">
                 <div>
                     <span class="eyebrow">OUR MISSION</span>
-                    <h1>We're <span class="wavy">KOVU</span> — giving every dog a voice through AI.</h1>
-                    <p class="hero-subheadline">Understand. Protect. Connect.</p>
-                    <p>KOVU was founded by canine behaviourists, veterinary researchers, and AI engineers who believed dog parents shouldn't have to guess when their best friend is anxious, overwhelmed, or ready to play.</p>
+                    <h1>We're <span class="wavy">KOVU</span> — giving every pet a voice through AI.</h1>
+                    <p class="hero-subheadline">Understand. Protect. Connect. Built for dogs &amp; cats.</p>
+                    <p>KOVU was founded by animal behaviourists, veterinary researchers, and AI engineers who believed pet parents shouldn't have to guess when their dog or cat is anxious, overwhelmed, or ready to play.</p>
 
                     <div class="badge-2x2">
                         <div class="mini-badge">
@@ -58,14 +58,14 @@
                     <div class="floating-pill floating-pill--top">
                         <div>
                             <strong>AI That Cares</strong>
-                            <span>Built with canine ethologists</span>
+                            <span>Canine &amp; feline ethologists</span>
                         </div>
                     </div>
 
                     <div class="floating-pill floating-pill--bottom">
                         <div>
                             <strong>50,000+ Hours</strong>
-                            <span>Annotated dog body language</span>
+                            <span>Dog &amp; cat body language data</span>
                         </div>
                     </div>
                 </div>
@@ -78,9 +78,9 @@
         <div class="container">
             <div class="quote-block">
                 <blockquote>
-                    "Dogs never hide how they feel — they show it in every shift of weight, breath, and posture. We built KOVU so every loving owner can finally read those signals in real time."
+                    "Dogs and cats never hide how they feel — they show it in every shift of weight, ear position, breath, and posture. We built KOVU so every loving pet parent can finally read those signals in real time."
                 </blockquote>
-                <cite>The KOVU Founding Team &mdash; Canine AI &amp; Ethology Lab</cite>
+                <cite>The KOVU Founding Team &mdash; Pet AI &amp; Ethology Lab</cite>
             </div>
         </div>
     </section>
@@ -90,21 +90,21 @@
         <div class="container">
             <div class="center center-narrow">
                 <span class="eyebrow">OUR STORY</span>
-                <h2>From rescue dog guesswork to real-time clarity.</h2>
-                <p>Every feature inside the KOVU Smart Collar was shaped by real dogs, real shelters, and peer-reviewed behavioural science.</p>
+                <h2>From pet guesswork to real-time clarity.</h2>
+                <p>Every feature inside the KOVU Smart Collar was shaped by real dogs, real cats, shelters, and peer-reviewed behavioural science.</p>
             </div>
 
             <div class="story-grid">
                 <article class="story-card">
                     <span class="story-tag">THE SPARK</span>
-                    <h3>Born from a misunderstood rescue</h3>
-                    <p style="margin-bottom: 0;">Our namesake dog, Kovu, was a sensitive rescue who went from calm to overwhelmed in seconds. We realized his body was warning us long before he barked — we just couldn't see it fast enough.</p>
+                    <h3>Born from misunderstood pets</h3>
+                    <p style="margin-bottom: 0;">Our namesake rescue dog Kovu and our studio cat Luna taught us the same truth: pets warn us long before they bark, hiss, or hide — their bodies tell the story first.</p>
                 </article>
 
                 <article class="story-card">
                     <span class="story-tag">ETHOLOGY + AI</span>
-                    <h3>50,000+ hours of canine behaviour data</h3>
-                    <p style="margin-bottom: 0;">We partnered with certified animal behaviourists to pair multi-axis motion, posture, and heart-rate variability readings with frame-by-frame emotion annotations across 60+ breeds.</p>
+                    <h3>50,000+ hours of dog &amp; cat behaviour data</h3>
+                    <p style="margin-bottom: 0;">We partnered with certified animal behaviourists to pair multi-axis motion, posture, and heart-rate variability readings with frame-by-frame emotion annotations across 60+ dog and cat breeds.</p>
                 </article>
 
                 <article class="story-card">
@@ -116,7 +116,7 @@
                 <article class="story-card">
                     <span class="story-tag">SCIENCE-LED</span>
                     <h3>Zero aversive hardware — ever</h3>
-                    <p style="margin-bottom: 0;">KOVU is 100% passive and humane. No shocks, no buzzes, no corrections — just gentle, feather-light sensing designed to deepen trust between you and your dog.</p>
+                    <p style="margin-bottom: 0;">KOVU is 100% passive and humane, with a breakaway safety clasp option for cats. No shocks, no buzzes — just gentle, feather-light sensing designed to deepen trust with your pet.</p>
                 </article>
             </div>
         </div>
@@ -213,20 +213,20 @@
             <div class="gallery-grid" style="margin-bottom: 56px;">
                 <figure class="gallery-card" style="margin: 0;">
                     <div class="gallery-card__media">
-                        <img src="{{ asset('img/5807837047933309630.jpg') }}" alt="KOVU Global Campaign Reveal">
+                        <img src="{{ asset('images/kovu-dog-cat.jpg') }}" alt="Dog and Cat wearing KOVU Smart Pet Collars" onerror="this.src='{{ asset('img/5807837047933309630.jpg') }}'">
                     </div>
                     <figcaption class="gallery-card__caption">
-                        <strong>Global Movement</strong>
-                        <span>Bringing canine emotional AI to every dog parent</span>
+                        <strong>Built for Dogs &amp; Cats</strong>
+                        <span>Bringing emotional AI to every pet parent</span>
                     </figcaption>
                 </figure>
                 <figure class="gallery-card" style="margin: 0;">
                     <div class="gallery-card__media">
-                        <img src="{{ asset('img/5807837047933309628.jpg') }}" alt="KOVU Smart Collar on Golden Retriever">
+                        <img src="{{ asset('images/kovu-cat.jpg') }}" alt="Cat wearing KOVU Smart Pet Collar" onerror="this.src='{{ asset('img/5807837047933309628.jpg') }}'">
                     </div>
                     <figcaption class="gallery-card__caption">
-                        <strong>Precision Hardware</strong>
-                        <span>Heart rate, body temp &amp; AI emotion sensing</span>
+                        <strong>Feline-Safe Precision</strong>
+                        <span>Feather-light breakaway collar for cats</span>
                     </figcaption>
                 </figure>
                 <figure class="gallery-card" style="margin: 0;">
@@ -241,8 +241,8 @@
             </div>
 
             <div class="cta-banner">
-                <h2>Ready to hear what your dog is telling you?</h2>
-                <p class="center-narrow" style="margin-bottom: 28px;">Try KOVU risk-free for 30 days and experience real-time emotional clarity on your very next walk.</p>
+                <h2>Ready to hear what your dog or cat is telling you?</h2>
+                <p class="center-narrow" style="margin-bottom: 28px;">Try KOVU risk-free for 30 days and experience real-time emotional clarity for your pets.</p>
                 <div class="btn-group btn-group--center">
                     <a href="{{ route('collar') }}" class="btn btn--primary">Explore KOVU Kits &rarr;</a>
                     <a href="{{ route('contact') }}" class="btn btn--outline-white">Contact Our Team</a>

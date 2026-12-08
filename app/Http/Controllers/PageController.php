@@ -16,7 +16,7 @@ class PageController extends Controller
                 'confidence' => '92%',
                 'percent' => 92,
                 'tone' => 'calm',
-                'note' => 'Soft posture, lifted paw, and calm heart-rate rhythm signal a polite request for attention, a treat, or going outside.',
+                'note' => 'Soft posture, lifted paw or gentle cheek rub, and calm heart-rate rhythm signal a polite request for attention, food, or play.',
             ],
             [
                 'key' => 'play',
@@ -25,7 +25,7 @@ class PageController extends Controller
                 'confidence' => '94%',
                 'percent' => 94,
                 'tone' => 'play',
-                'note' => 'Play-bow motion pattern paired with upbeat tail cadence and elevated joyful arousal — time for fetch or tug!',
+                'note' => 'Dog play-bows or cat pounce crouches paired with upbeat movement cadence and joyful arousal — time for fetch, chase, or wand toys!',
             ],
             [
                 'key' => 'like',
@@ -34,7 +34,7 @@ class PageController extends Controller
                 'confidence' => '91%',
                 'percent' => 91,
                 'tone' => 'calm',
-                'note' => 'Loose, wiggly gait and steady parasympathetic heart-rate variability indicate warmth, trust, and social bonding.',
+                'note' => 'Loose, wiggly gait in dogs or slow-blink, purring warmth in cats with steady heart-rate variability indicate deep trust and affection.',
             ],
             [
                 'key' => 'scared',
@@ -43,7 +43,7 @@ class PageController extends Controller
                 'confidence' => '95%',
                 'percent' => 95,
                 'tone' => 'stress',
-                'note' => 'Low crouched posture, stillness spikes, and rapid breathing alert you immediately so you can comfort or move away from triggers.',
+                'note' => 'Crouched posture, freeze spikes, hiding tendencies, and rapid breathing alert you immediately so you can comfort your pet or remove triggers.',
             ],
             [
                 'key' => 'alert',
@@ -52,7 +52,7 @@ class PageController extends Controller
                 'confidence' => '93%',
                 'percent' => 93,
                 'tone' => 'alert',
-                'note' => 'Forward weight shift, fixed head orientation, and heightened vigilance — your dog noticed something new in the environment.',
+                'note' => 'Forward weight shift, fixed head orientation, and heightened vigilance — your dog or cat noticed something new in the environment.',
             ],
             [
                 'key' => 'defensive',
@@ -61,7 +61,7 @@ class PageController extends Controller
                 'confidence' => '94%',
                 'percent' => 94,
                 'tone' => 'stress',
-                'note' => 'Micro-tension signatures and defensive stance detected early — gives you a crucial window to create distance safely.',
+                'note' => 'Micro-tension signatures, arched posture, or defensive stance detected early — gives you a crucial window to create calm space safely.',
             ],
             [
                 'key' => 'destress',
@@ -79,7 +79,7 @@ class PageController extends Controller
                 'confidence' => '93%',
                 'percent' => 93,
                 'tone' => 'calm',
-                'note' => 'Deep resting rhythm, relaxed muscle tone, and calm breathing confirm your dog feels completely safe and content.',
+                'note' => 'Deep resting rhythm, relaxed muscle tone, and calm breathing confirm your dog or cat feels completely safe and content.',
             ],
             [
                 'key' => 'space',
@@ -88,7 +88,7 @@ class PageController extends Controller
                 'confidence' => '92%',
                 'percent' => 92,
                 'tone' => 'stress',
-                'note' => 'Avoidance micro-movements and rising stress index tell you your dog is socially saturated and needs a quiet break.',
+                'note' => 'Avoidance micro-movements, tail flicks, and rising stress index tell you your pet is socially saturated and needs a quiet break.',
             ],
         ];
     }
@@ -98,43 +98,43 @@ class PageController extends Controller
         return [
             [
                 'id' => 'kovu-collar',
-                'tag' => 'MOST POPULAR',
-                'title' => 'KOVU Smart Collar',
+                'tag' => 'MOST POPULAR · DOGS & CATS',
+                'title' => 'KOVU Smart Pet Collar',
                 'image' => '/img/5807837047933309625.jpg',
-                'summary' => 'Our flagship lightweight AI smart collar with IP68 waterproofing, heart-rate & body-temp monitoring, and real-time 9-emotion decoding.',
-                'best_for' => 'Everyday dog parents who want instant emotional clarity and daily wellness summaries.',
-                'includes' => 'KOVU Smart Collar (S / M / L), magnetic fast charger, free iOS & Android app, 3-month Pro AI trial.',
-                'outcome' => 'Know how your dog feels within seconds — on walks, at home, or while you are away.',
+                'summary' => 'Our flagship lightweight AI smart collar for dogs and cats — featuring IP68 waterproofing, heart-rate & body-temp monitoring, breakaway cat strap option, and real-time 9-emotion decoding.',
+                'best_for' => 'Everyday dog and cat parents who want instant emotional clarity and daily wellness summaries.',
+                'includes' => 'KOVU Smart Collar (Cat Breakaway or Dog S/M/L), magnetic fast charger, free iOS & Android app, 3-month Pro AI trial.',
+                'outcome' => 'Know how your dog or cat feels within seconds — on walks, at home, or while you are away.',
             ],
             [
                 'id' => 'kovu-pro-bundle',
                 'tag' => 'BEST VALUE',
                 'title' => 'KOVU Collar + 1-Year Pro AI',
                 'image' => '/img/5807837047933309628.jpg',
-                'summary' => 'Pair the KOVU Smart Collar with a full year of deep behavioural trend analytics, trigger heatmaps, and personalised insights.',
-                'best_for' => 'Reactive, rescue, or sensitive dogs who benefit from long-term trigger & stress trend tracking.',
+                'summary' => 'Pair the KOVU Smart Collar with a full year of deep behavioural trend analytics, trigger heatmaps, and personalised canine & feline insights.',
+                'best_for' => 'Sensitive, anxious, or rescue dogs and cats who benefit from long-term trigger & stress trend tracking.',
                 'includes' => 'KOVU Smart Collar, 12 months KOVU Pro AI insights, vet-ready PDF wellness reports, priority support.',
-                'outcome' => 'Spot anxiety patterns weeks earlier and share objective emotional data with your trainer or vet.',
+                'outcome' => 'Spot hidden feline stress or canine anxiety patterns weeks earlier and share objective data with your vet.',
             ],
             [
                 'id' => 'family-pack',
-                'tag' => 'MULTI-DOG PACK',
-                'title' => 'Multi-Dog Family Pack (2 Collars)',
-                'image' => '/img/5807837047933309627.jpg',
-                'summary' => 'Track two dogs side by side in one unified KOVU app dashboard — see how their moods influence each other all day.',
-                'best_for' => 'Multi-dog households managing play energy, resource tension, or introducing a new pup.',
-                'includes' => '2× KOVU Smart Collars (mix & match sizes), dual charging dock, shared family app access.',
-                'outcome' => 'Harmony at home with clear visibility into when play is fun versus when one dog needs space.',
+                'tag' => 'MULTI-PET PACK',
+                'title' => 'Dog & Cat Multi-Pet Pack (2 Collars)',
+                'image' => '/images/kovu-dog-cat.jpg',
+                'summary' => 'Track two pets side by side in one unified KOVU app dashboard — mix and match dog and cat sizes to see how their moods influence each other all day.',
+                'best_for' => 'Multi-pet households with dogs, cats, or both managing play energy, territory tension, or introducing a new pet.',
+                'includes' => '2× KOVU Smart Collars (any mix of Cat Breakaway & Dog S/M/L), dual charging dock, shared family app access.',
+                'outcome' => 'Harmony at home with clear visibility into when play is fun versus when one pet needs space.',
             ],
             [
                 'id' => 'clinic-bundle',
                 'tag' => 'PRO & CLINICS',
-                'title' => 'KOVU Trainer & Vet Bundle',
-                'image' => '/img/5807837047933309629.jpg',
-                'summary' => 'Built for certified dog trainers, behaviourists, and veterinary clinics monitoring multiple client dogs with clinical precision.',
-                'best_for' => 'Dog trainers, board-and-train facilities, shelters, and fear-free veterinary practices.',
-                'includes' => '3× KOVU Smart Collars, multi-client Pro dashboard, CSV/PDF behaviour exports, dedicated onboarding.',
-                'outcome' => 'Deliver measurable, science-backed emotional progress reports that clients can see and trust.',
+                'title' => 'KOVU Vet & Behaviourist Bundle',
+                'image' => '/images/kovu-cat.jpg',
+                'summary' => 'Built for veterinarians, certified pet behaviourists, and fear-free clinics monitoring canine and feline patients with clinical precision.',
+                'best_for' => 'Vet clinics, dog & cat behaviourists, boarding facilities, and animal shelters.',
+                'includes' => '3× KOVU Smart Collars (dog & cat straps), multi-patient Pro dashboard, CSV/PDF behaviour exports, dedicated onboarding.',
+                'outcome' => 'Deliver measurable, science-backed emotional wellness reports that pet parents can see and trust.',
             ],
         ];
     }
@@ -180,14 +180,14 @@ class PageController extends Controller
     {
         $validated = $request->validate([
             'first_name' => 'required|string|max:80',
-            'dog_name' => 'required|string|max:80',
+            'pet_name' => 'required|string|max:80',
             'email' => 'required|email|max:120',
             'goal' => 'required|string|max:100',
         ]);
 
         return back()->with(
             'lead_success',
-            "Thanks, {$validated['first_name']}! We've sent the Free Dog Body Language Guide for {$validated['dog_name']} to {$validated['email']}."
+            "Thanks, {$validated['first_name']}! We've sent the Free Dog & Cat Body Language Guide for {$validated['pet_name']} to {$validated['email']}."
         );
     }
 
@@ -206,4 +206,3 @@ class PageController extends Controller
         );
     }
 }
-

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'KOVU — AI Smart Dog Collar | Understand. Protect. Connect.')</title>
-    <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your dog\'s body language across 9 distinct emotions in real time. Understand. Protect. Connect.')">
+    <title>@yield('title', 'KOVU — AI Smart Pet Collar for Dogs & Cats | Understand. Protect. Connect.')</title>
+    <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time. Understand. Protect. Connect.')">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,11 +30,11 @@
                         <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
                     </a>
                     <div class="nav-dropdown">
-                        <a href="{{ route('collar') }}">All Collar Kits</a>
-                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Collar</a>
+                        <a href="{{ route('collar') }}">All Pet Collar Kits</a>
+                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Pet Collar</a>
                         <a href="{{ route('collar') }}#kovu-pro-bundle">Collar + 1-Year Pro AI</a>
-                        <a href="{{ route('collar') }}#family-pack">Multi-Dog Family Pack</a>
-                        <a href="{{ route('collar') }}#clinic-bundle">Trainer &amp; Vet Bundle</a>
+                        <a href="{{ route('collar') }}#family-pack">Dog &amp; Cat Multi-Pet Pack</a>
+                        <a href="{{ route('collar') }}#clinic-bundle">Vet &amp; Behaviourist Bundle</a>
                     </div>
                 </div>
 
@@ -104,7 +104,7 @@
                     </a>
                     <p style="font-size: 0.94rem; color: rgba(255,255,255,0.75); max-width: 300px;">
                         <strong style="color: #F2B33D;">UNDERSTAND. PROTECT. CONNECT.</strong><br>
-                        AI that cares — decoding your dog's body language across 9 real-time emotions so you can protect their well-being.
+                        AI that cares — decoding your pet's body language (especially dogs &amp; cats) across 9 real-time emotions to protect their well-being.
                     </p>
                     <div class="social-row">
                         <a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Instagram (@kovu_005)" title="Instagram: @kovu_005">
@@ -124,7 +124,7 @@
                     <ul>
                         <li><a href="{{ route('collar') }}">KOVU Smart Collar</a></li>
                         <li><a href="{{ route('emotions') }}">9 Decoded Emotions</a></li>
-                        <li><a href="{{ route('home') }}#free-guide">Free Body Language Guide</a></li>
+                        <li><a href="{{ route('home') }}#free-guide">Free Pet Body Language Guide</a></li>
                     </ul>
                 </div>
 
