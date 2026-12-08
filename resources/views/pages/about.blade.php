@@ -136,7 +136,7 @@
                     <div class="monogram">ER</div>
                     <div>
                         <h3 style="margin-bottom: 4px; font-size: 1.18rem;">Dr. Elena Rostova, DVM</h3>
-                        <p style="margin: 0; font-size: 0.94rem;">Veterinary Behaviourist &amp; Fear-Free Clinical Advisor specializing in canine stress physiology.</p>
+                        <p style="margin: 0; font-size: 0.94rem;">Veterinary Behaviourist &amp; Fear-Free Clinical Advisor specializing in canine &amp; feline stress physiology.</p>
                     </div>
                 </div>
 
@@ -160,7 +160,7 @@
                     <div class="monogram">JT</div>
                     <div>
                         <h3 style="margin-bottom: 4px; font-size: 1.18rem;">Dr. James Takahashi</h3>
-                        <p style="margin: 0; font-size: 0.94rem;">Canine Ethology Researcher focused on cross-breed body language and social communication.</p>
+                        <p style="margin: 0; font-size: 0.94rem;">Animal Ethology Researcher focused on cross-breed dog &amp; cat body language and social communication.</p>
                     </div>
                 </div>
             </div>
@@ -180,7 +180,7 @@
                 <article class="pillar-card">
                     <span class="story-tag">01 · UNDERSTAND</span>
                     <h3>Listen before reacting</h3>
-                    <p style="margin: 0;">Behaviour is communication. When you know your dog feels scared or needs space, frustration turns into empathy immediately.</p>
+                    <p style="margin: 0;">Behaviour is communication. When you know your dog or cat feels scared or needs space, frustration turns into empathy immediately.</p>
                 </article>
 
                 <article class="pillar-card">

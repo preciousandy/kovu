@@ -6,21 +6,33 @@
     <title>@yield('title', 'KOVU — AI Smart Pet Collar for Dogs & Cats | Understand. Protect. Connect.')</title>
     <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time. Understand. Protect. Connect.')">
 
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}">
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}">
+    <meta name="theme-color" content="#000000">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/kovu.css') }}">
 </head>
 <body>
+    {{-- KOVU Brand Preloader --}}
+    <div class="kovu-preloader" id="kovuPreloader" role="status" aria-label="Loading KOVU">
+        <div class="kovu-preloader__glow" aria-hidden="true"></div>
+        <div class="kovu-preloader__inner">
+            <img src="{{ asset('images/kovu-logo-preloader.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="kovu-preloader__logo">
+            <div class="kovu-preloader__bar" aria-hidden="true">
+                <div class="kovu-preloader__bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
     {{-- Sticky White Header (SpiritDog Architecture) --}}
     <header class="site-header" id="siteHeader">
         <div class="container header-inner">
             <a href="{{ route('home') }}" class="brand-logo" aria-label="KOVU Home">
-                <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="40" height="40" rx="10" fill="#232E3A"/>
-                    <path d="M11 10H16.5V18.2L24.5 10H31L22.2 19.3L31.5 30H24.8L18.2 22.3L16.5 24.1V30H11V10Z" fill="#E8722A"/>
-                </svg>
-                <span>KOVU</span>
+                <img src="{{ asset('images/kovu-logo-light.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="brand-logo__img">
             </a>
 
             <nav class="main-nav" aria-label="Main Navigation">
@@ -95,12 +107,8 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 14px;">
-                        <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="40" height="40" rx="10" fill="rgba(255,255,255,0.1)"/>
-                            <path d="M11 10H16.5V18.2L24.5 10H31L22.2 19.3L31.5 30H24.8L18.2 22.3L16.5 24.1V30H11V10Z" fill="#E8722A"/>
-                        </svg>
-                        <span>KOVU</span>
+                    <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 16px;" aria-label="KOVU Home">
+                        <img src="{{ asset('images/kovu-logo-dark.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="brand-logo__img brand-logo__img--footer">
                     </a>
                     <p style="font-size: 0.94rem; color: rgba(255,255,255,0.75); max-width: 300px;">
                         <strong style="color: #F2B33D;">UNDERSTAND. PROTECT. CONNECT.</strong><br>

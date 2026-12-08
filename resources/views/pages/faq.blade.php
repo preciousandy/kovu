@@ -79,7 +79,7 @@
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        Never. KOVU is 100% passive, humane, and force-free. It contains only gentle biometric and motion sensors that listen to your dog's body language — zero shocks, zero buzzes, and zero aversive corrections.
+                        Never. KOVU is 100% passive, humane, and force-free. It contains only gentle biometric and motion sensors that listen to your pet's body language — zero shocks, zero buzzes, and zero aversive corrections.
                     </div>
                 </div>
 
@@ -129,7 +129,7 @@
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        Try KOVU at home for 30 full days. If you or your dog aren't completely delighted, simply email hello@kovu.com for a prepaid return label and a full 100% refund.
+                        Try KOVU at home for 30 full days. If you or your pet aren't completely delighted, simply email hello@kovu.com for a prepaid return label and a full 100% refund.
                     </div>
                 </div>
             </div>

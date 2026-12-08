@@ -1,3 +1,31 @@
+// 0. KOVU Brand Preloader — smooth, fast dismissal with safety fallback
+(() => {
+  const preloader = document.getElementById('kovuPreloader');
+  if (!preloader) return;
+
+  const startTime = Date.now();
+  const minDisplayMs = 550;
+  let dismissed = false;
+
+  const hidePreloader = () => {
+    if (dismissed) return;
+    dismissed = true;
+    const elapsed = Date.now() - startTime;
+    const delay = Math.max(0, minDisplayMs - elapsed);
+    setTimeout(() => {
+      preloader.classList.add('is-hidden');
+      setTimeout(() => preloader.remove(), 620);
+    }, delay);
+  };
+
+  if (document.readyState === 'complete') {
+    hidePreloader();
+  } else {
+    window.addEventListener('load', hidePreloader, { once: true });
+    setTimeout(hidePreloader, 2400);
+  }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Sticky Header shadow on scroll
   const header = document.getElementById('siteHeader');
