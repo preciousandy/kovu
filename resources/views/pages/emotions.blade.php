@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', '9 Decoded Pet Emotions for Dogs & Cats — How KOVU AI Works')
+@section('title', '9 Decoded Pet Emotions for Dogs & Cats — KovuPet AI | kovupet.com')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT --}}

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'KOVU Smart Pet Collar Kits — Built for Dogs & Cats')
+@section('title', 'KovuPet Smart Collar Kits — Built for Dogs & Cats | kovupet.com')
 
 @section('content')
     {{-- 1. DARK FULL-WIDTH HERO WITH ANCHOR FILTER PILLS (SpiritDog Catalog Architecture) --}}

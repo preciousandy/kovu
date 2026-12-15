@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'KOVU — They Show It. We Know It. | AI Smart Pet Collar for Dogs & Cats')
+@section('title', 'KovuPet — They Show It. We Know It. | AI Smart Pet Collar for Dogs & Cats')
 
 @section('content')
     {{-- 1. HERO SECTION (Warm Biscuit -> White Gradient, 2-Col Split) --}}

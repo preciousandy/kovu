@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'KOVU — AI Smart Pet Collar for Dogs & Cats | Understand. Protect. Connect.')</title>
-    <meta name="description" content="@yield('meta_description', 'KOVU uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time. Understand. Protect. Connect.')">
+    <title>@yield('title', 'KovuPet — AI Smart Pet Collar for Dogs & Cats | kovupet.com')</title>
+    <meta name="description" content="@yield('meta_description', 'KovuPet (kovupet.com) uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time.')">
 
     <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}?v=2">
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
@@ -25,11 +25,11 @@
     </style>
 </head>
 <body>
-    {{-- KOVU Brand Preloader --}}
-    <div class="kovu-preloader" id="kovuPreloader" role="status" aria-label="Loading KOVU">
+    {{-- KovuPet Brand Preloader --}}
+    <div class="kovu-preloader" id="kovuPreloader" role="status" aria-label="Loading KovuPet">
         <div class="kovu-preloader__glow" aria-hidden="true"></div>
         <div class="kovu-preloader__inner">
-            <img src="{{ asset('images/kovu-logo-preloader.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="kovu-preloader__logo">
+            <img src="{{ asset('images/kovu-logo-preloader.png') }}?v={{ filemtime(public_path('images/kovu-logo-preloader.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="kovu-preloader__logo">
             <div class="kovu-preloader__bar" aria-hidden="true">
                 <div class="kovu-preloader__bar-fill"></div>
             </div>
@@ -39,8 +39,8 @@
     {{-- Sticky White Header (SpiritDog Architecture) --}}
     <header class="site-header" id="siteHeader">
         <div class="container header-inner">
-            <a href="{{ route('home') }}" class="brand-logo" aria-label="KOVU Home">
-                <img src="{{ asset('images/kovu-logo-light.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="brand-logo__img">
+            <a href="{{ route('home') }}" class="brand-logo" aria-label="KovuPet Home">
+                <img src="{{ asset('images/kovu-logo-light.png') }}?v={{ filemtime(public_path('images/kovu-logo-light.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="brand-logo__img">
             </a>
 
             <nav class="main-nav" aria-label="Main Navigation">
@@ -115,8 +115,8 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 16px;" aria-label="KOVU Home">
-                        <img src="{{ asset('images/kovu-logo-dark.png') }}" alt="KOVU — Discover More. Know More. Live Better." class="brand-logo__img brand-logo__img--footer">
+                    <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 16px;" aria-label="KovuPet Home">
+                        <img src="{{ asset('images/kovu-logo-dark.png') }}?v={{ filemtime(public_path('images/kovu-logo-dark.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="brand-logo__img brand-logo__img--footer">
                     </a>
                     <p style="font-size: 0.94rem; color: rgba(255,255,255,0.75); max-width: 300px;">
                         <strong style="color: #F2B33D;">UNDERSTAND. PROTECT. CONNECT.</strong><br>
@@ -157,18 +157,18 @@
                 <div class="footer-col">
                     <h4>Contact Us</h4>
                     <ul>
-                        <li><a href="mailto:hello@kovu.com">hello@kovu.com</a></li>
+                        <li><a href="mailto:hello@kovupet.com">hello@kovupet.com</a></li>
                         <li><a href="tel:+447301546119">+44 7301546119</a></li>
                         <li><a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer">Instagram: @kovu_005</a></li>
                         <li><a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovu_005</a></li>
                         <li><a href="https://facebook.com/kovu_005" target="_blank" rel="noopener noreferrer">Facebook: kovu_005</a></li>
-                        <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovu.com</li>
+                        <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovupet.com</li>
                     </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <span>&copy; {{ date('Y') }} KOVU Technologies Inc. All rights reserved.</span>
+                <span>&copy; {{ date('Y') }} KovuPet (kovupet.com). All rights reserved.</span>
                 <div class="footer-legal">
                     <a href="{{ route('faq') }}">30-Day Guarantee</a>
                     <a href="{{ route('faq') }}">Privacy Policy</a>

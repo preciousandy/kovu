@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Contact KOVU — Support, Sizing & Pre-Order Inquiries')
+@section('title', 'Contact KovuPet — Support, Sizing & Pre-Order Inquiries | kovupet.com')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT (SpiritDog Contact Architecture) --}}
@@ -19,7 +19,7 @@
                     <p>Have a question about dog or cat collar sizing, breakaway straps, multi-pet packs, vet clinics, or your order? Our human support team replies within 1 business day.</p>
 
                     <div class="btn-group">
-                        <a href="mailto:hello@kovu.com" class="btn btn--primary">Email hello@kovu.com &rarr;</a>
+                        <a href="mailto:hello@kovupet.com" class="btn btn--primary">Email hello@kovupet.com &rarr;</a>
                         <a href="tel:+447301546119" class="btn btn--outline">+44 7301546119</a>
                     </div>
                 </div>
@@ -67,7 +67,7 @@
 
                 <div class="method-card">
                     <span class="story-tag">EMAIL US</span>
-                    <h3><a href="mailto:hello@kovu.com">hello@kovu.com</a></h3>
+                    <h3><a href="mailto:hello@kovupet.com">hello@kovupet.com</a></h3>
                     <p style="margin: 0;">For sizing help, pre-orders, trainer partnerships, and press inquiries. Replies within 24 hours.</p>
                 </div>
 

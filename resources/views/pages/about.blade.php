@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'About KOVU — Our Story, Mission & Pet AI Science for Dogs & Cats')
+@section('title', 'About KovuPet — Our Story, Mission & Pet AI Science | kovupet.com')
 
 @section('content')
     {{-- 1. WARM HERO SPLIT (SpiritDog About Page Architecture) --}}
