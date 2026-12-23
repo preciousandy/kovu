@@ -129,7 +129,7 @@
                         <span class="accordion-icon">+</span>
                     </button>
                     <div class="accordion-body">
-                        Try KovuPet at home for 30 full days. If you or your pet aren't completely delighted, simply email hello@kovupet.com for a prepaid return label and a full 100% refund.
+                        Try KovuPet at home for 30 full days. If you or your pet aren't completely delighted, simply email info@kovupet.com for a prepaid return label and a full 100% refund.
                     </div>
                 </div>
             </div>

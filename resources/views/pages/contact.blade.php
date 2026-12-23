@@ -19,7 +19,7 @@
                     <p>Have a question about dog or cat collar sizing, breakaway straps, multi-pet packs, vet clinics, or your order? Our human support team replies within 1 business day.</p>
 
                     <div class="btn-group">
-                        <a href="mailto:hello@kovupet.com" class="btn btn--primary">Email hello@kovupet.com &rarr;</a>
+                        <a href="mailto:info@kovupet.com" class="btn btn--primary">Email info@kovupet.com &rarr;</a>
                         <a href="tel:+447301546119" class="btn btn--outline">+44 7301546119</a>
                     </div>
                 </div>
@@ -67,7 +67,7 @@
 
                 <div class="method-card">
                     <span class="story-tag">EMAIL US</span>
-                    <h3><a href="mailto:hello@kovupet.com">hello@kovupet.com</a></h3>
+                    <h3><a href="mailto:info@kovupet.com">info@kovupet.com</a></h3>
                     <p style="margin: 0;">For sizing help, pre-orders, trainer partnerships, and press inquiries. Replies within 24 hours.</p>
                 </div>
 
@@ -91,6 +91,10 @@
 
                 @if(session('contact_success'))
                     <div class="alert-success">{{ session('contact_success') }}</div>
+                @endif
+
+                @if(session('contact_error'))
+                    <div class="alert-error">{{ session('contact_error') }}</div>
                 @endif
 
                 @if($errors->any() && old('form_type') === 'contact')

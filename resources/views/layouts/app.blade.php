@@ -157,7 +157,7 @@
                 <div class="footer-col">
                     <h4>Contact Us</h4>
                     <ul>
-                        <li><a href="mailto:hello@kovupet.com">hello@kovupet.com</a></li>
+                        <li><a href="mailto:info@kovupet.com">info@kovupet.com</a></li>
                         <li><a href="tel:+447301546119">+44 7301546119</a></li>
                         <li><a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer">Instagram: @kovu_005</a></li>
                         <li><a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovu_005</a></li>

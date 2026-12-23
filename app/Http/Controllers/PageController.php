@@ -2,7 +2,11 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\ContactFormSubmitted;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
+use Throwable;
 
 class PageController extends Controller
 {
@@ -200,9 +204,19 @@ class PageController extends Controller
             'message' => 'required|string|min:10|max:2000',
         ]);
 
+        try {
+            Mail::to('info@kovupet.com')->send(new ContactFormSubmitted($validated));
+        } catch (Throwable $e) {
+            Log::error('Contact form email failed: ' . $e->getMessage());
+
+            return back()
+                ->withInput()
+                ->with('contact_error', 'We could not send your message right now. Please email us directly at info@kovupet.com or call +44 7301546119.');
+        }
+
         return back()->with(
             'contact_success',
-            "Thank you, {$validated['name']}! Our KOVU care team received your message and will reply to {$validated['email']} within 1 business day."
+            "Thank you, {$validated['name']}! Your message has been sent to our KovuPet team and we'll reply to {$validated['email']} within 1 business day."
         );
     }
 }
