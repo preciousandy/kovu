@@ -484,6 +484,12 @@
                     </div>
                 @endif
 
+                @if(session('lead_error'))
+                    <div class="alert-error" style="max-width: 760px; margin: 22px auto 0; text-align: left;">
+                        {{ session('lead_error') }}
+                    </div>
+                @endif
+
                 @if($errors->any() && old('form_type') === 'lead')
                     <div class="alert-error" style="max-width: 760px; margin: 22px auto 0; text-align: left;">
                         Please fill in all fields with a valid email address.

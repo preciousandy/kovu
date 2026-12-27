@@ -3,6 +3,8 @@
 namespace App\Http\Controllers;
 
 use App\Mail\ContactFormSubmitted;
+use App\Mail\FreeGuideDelivery;
+use App\Mail\FreeGuideRequested;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
@@ -188,6 +190,20 @@ class PageController extends Controller
             'email' => 'required|email|max:120',
             'goal' => 'required|string|max:100',
         ]);
+
+        try {
+            // Notify info@kovupet.com of the new Free Guide lead
+            Mail::to('info@kovupet.com')->send(new FreeGuideRequested($validated));
+
+            // Deliver the 9-Emotions Pet Body Language Guide directly to the user
+            Mail::to($validated['email'])->send(new FreeGuideDelivery($validated, $this->emotionsData()));
+        } catch (Throwable $e) {
+            Log::error('Free guide email failed: ' . $e->getMessage());
+
+            return back()
+                ->withInput()
+                ->with('lead_error', 'We could not send your guide right now. Please email info@kovupet.com and we will send it right over.');
+        }
 
         return back()->with(
             'lead_success',

@@ -123,13 +123,13 @@
                         AI that cares — decoding your pet's body language (especially dogs &amp; cats) across 9 real-time emotions to protect their well-being.
                     </p>
                     <div class="social-row">
-                        <a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Instagram (@kovu_005)" title="Instagram: @kovu_005">
+                        <a href="https://instagram.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Instagram (@kovupet_005)" title="Instagram: @kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                         </a>
-                        <a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU TikTok (@Kovu_005)" title="TikTok: @Kovu_005">
+                        <a href="https://www.tiktok.com/@kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU TikTok (@kovupet_005)" title="TikTok: @kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.19 8.19 0 0 0 4.76 1.52V6.83a4.84 4.84 0 0 1-1-.14z"/></svg>
                         </a>
-                        <a href="https://facebook.com/kovu_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Facebook (kovu_005)" title="Facebook: kovu_005">
+                        <a href="https://facebook.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Facebook (kovupet_005)" title="Facebook: kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
                         </a>
                     </div>
