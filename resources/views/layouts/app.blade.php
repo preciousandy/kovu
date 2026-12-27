@@ -159,9 +159,9 @@
                     <ul>
                         <li><a href="mailto:info@kovupet.com">info@kovupet.com</a></li>
                         <li><a href="tel:+447301546119">+44 7301546119</a></li>
-                        <li><a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer">Instagram: @kovu_005</a></li>
-                        <li><a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovu_005</a></li>
-                        <li><a href="https://facebook.com/kovu_005" target="_blank" rel="noopener noreferrer">Facebook: kovu_005</a></li>
+                        <li><a href="https://instagram.com/kovu_005" target="_blank" rel="noopener noreferrer">Instagram: @kovupet_005</a></li>
+                        <li><a href="https://www.tiktok.com/@Kovu_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovupet_005</a></li>
+                        <li><a href="https://facebook.com/kovu_005" target="_blank" rel="noopener noreferrer">Facebook: kovupet_005</a></li>
                         <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovupet.com</li>
                     </ul>
                 </div>
