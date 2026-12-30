@@ -6,10 +6,10 @@
     <title>@yield('title', 'KovuPet — AI Smart Pet Collar for Dogs & Cats | kovupet.com')</title>
     <meta name="description" content="@yield('meta_description', 'KovuPet (kovupet.com) uses AI to decode your pet\'s body language — built especially for dogs and cats — across 9 distinct emotions in real time.')">
 
-    <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}?v=2">
-    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}?v=2">
-    <meta name="theme-color" content="#000000">
+    <link rel="icon" type="image/png" sizes="64x64" href="{{ asset('favicon.png') }}?v=3">
+    <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=3">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}?v=3">
+    <meta name="theme-color" content="#1B2430">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,11 +17,11 @@
     <link rel="stylesheet" href="{{ asset('css/kovu.css') }}?v={{ filemtime(public_path('css/kovu.css')) }}">
     <style>
         /* Critical inline styles so preloader & logos never render unstyled even under aggressive CDN caching */
-        .kovu-preloader{position:fixed;inset:0;z-index:9999;background:#000;display:flex;align-items:center;justify-content:center;padding:24px;opacity:1;visibility:visible;transition:opacity .55s cubic-bezier(.22,1,.36,1),visibility .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
+        .kovu-preloader{position:fixed;inset:0;z-index:9999;background:#1B2430;display:flex;align-items:center;justify-content:center;padding:24px;opacity:1;visibility:visible;transition:opacity .55s cubic-bezier(.22,1,.36,1),visibility .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
         .kovu-preloader.is-hidden{opacity:0;visibility:hidden;transform:scale(1.03);pointer-events:none}
-        .kovu-preloader__logo{width:min(340px,74vw);height:auto;display:block}
-        .brand-logo__img{height:44px;max-height:44px;width:auto;display:block;object-fit:contain}
-        .brand-logo__img--footer{height:52px;max-height:52px}
+        .kovu-preloader__logo{width:min(280px,70vw);height:auto;display:block}
+        .brand-logo__img{height:48px;max-height:48px;width:auto;display:block;object-fit:contain}
+        .brand-logo__img--footer{height:56px;max-height:56px}
     </style>
 </head>
 <body>
@@ -29,7 +29,7 @@
     <div class="kovu-preloader" id="kovuPreloader" role="status" aria-label="Loading KovuPet">
         <div class="kovu-preloader__glow" aria-hidden="true"></div>
         <div class="kovu-preloader__inner">
-            <img src="{{ asset('images/kovu-logo-preloader.png') }}?v={{ filemtime(public_path('images/kovu-logo-preloader.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="kovu-preloader__logo">
+            <img src="{{ asset('images/kovu-logo-preloader.png') }}?v={{ filemtime(public_path('images/kovu-logo-preloader.png')) }}" alt="KovuPet — They Show It. We Know It." class="kovu-preloader__logo">
             <div class="kovu-preloader__bar" aria-hidden="true">
                 <div class="kovu-preloader__bar-fill"></div>
             </div>
@@ -40,7 +40,7 @@
     <header class="site-header" id="siteHeader">
         <div class="container header-inner">
             <a href="{{ route('home') }}" class="brand-logo" aria-label="KovuPet Home">
-                <img src="{{ asset('images/kovu-logo-light.png') }}?v={{ filemtime(public_path('images/kovu-logo-light.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="brand-logo__img">
+                <img src="{{ asset('images/kovu-logo-light.png') }}?v={{ filemtime(public_path('images/kovu-logo-light.png')) }}" alt="KovuPet — They Show It. We Know It." class="brand-logo__img">
             </a>
 
             <nav class="main-nav" aria-label="Main Navigation">
@@ -116,7 +116,7 @@
             <div class="footer-grid">
                 <div class="footer-col">
                     <a href="{{ route('home') }}" class="brand-logo brand-logo--white" style="margin-bottom: 16px;" aria-label="KovuPet Home">
-                        <img src="{{ asset('images/kovu-logo-dark.png') }}?v={{ filemtime(public_path('images/kovu-logo-dark.png')) }}" alt="KovuPet — Discover More. Know More. Live Better." class="brand-logo__img brand-logo__img--footer">
+                        <img src="{{ asset('images/kovu-logo-dark.png') }}?v={{ filemtime(public_path('images/kovu-logo-dark.png')) }}" alt="KovuPet — They Show It. We Know It." class="brand-logo__img brand-logo__img--footer">
                     </a>
                     <p style="font-size: 0.94rem; color: rgba(255,255,255,0.75); max-width: 300px;">
                         <strong style="color: #F2B33D;">UNDERSTAND. PROTECT. CONNECT.</strong><br>

@@ -286,7 +286,7 @@ p {
 }
 
 .brand-logo__img {
-  height: 46px;
+  height: 48px;
   width: auto;
   display: block;
   object-fit: contain;
@@ -299,17 +299,17 @@ p {
 }
 
 .brand-logo__img--footer {
-  height: 54px;
+  height: 56px;
 }
 
 /* ==========================================================================
-   KOVU Brand Preloader
+   KovuPet Brand Preloader
    ========================================================================== */
 .kovu-preloader {
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: #000000;
+  background: #1B2430;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -333,7 +333,7 @@ p {
   width: 420px;
   height: 220px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(41, 163, 240, 0.22) 0%, rgba(0, 0, 0, 0) 70%);
+  background: radial-gradient(circle, rgba(232, 114, 42, 0.24) 0%, rgba(27, 36, 48, 0) 70%);
   filter: blur(28px);
   animation: kovuGlowPulse 2.2s ease-in-out infinite;
   pointer-events: none;
@@ -345,12 +345,12 @@ p {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
   animation: kovuLogoReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .kovu-preloader__logo {
-  width: min(360px, 76vw);
+  width: min(280px, 70vw);
   height: auto;
   display: block;
 }
@@ -359,7 +359,7 @@ p {
   width: min(210px, 52vw);
   height: 3px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.14);
   overflow: hidden;
   position: relative;
 }
@@ -371,7 +371,7 @@ p {
   left: -45%;
   width: 45%;
   border-radius: 999px;
-  background: linear-gradient(90deg, transparent, #29A3F0, #FFFFFF, #29A3F0, transparent);
+  background: linear-gradient(90deg, transparent, #E8722A, #FDE7D6, #E8722A, transparent);
   animation: kovuBarSweep 1.15s ease-in-out infinite;
 }
 
