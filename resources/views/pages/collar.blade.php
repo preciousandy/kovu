@@ -6,15 +6,15 @@
     {{-- 1. DARK FULL-WIDTH HERO WITH ANCHOR FILTER PILLS (SpiritDog Catalog Architecture) --}}
     <section class="dark-hero">
         <div class="container">
-            <span class="eyebrow" style="color: #F2B33D;">KOVU SMART PET COLLAR</span>
+            <span class="eyebrow" style="color: #F2B33D;">KOVUPET SMART PET COLLAR</span>
             <h1>9 Emotions. 1 Smart Collar. Built for Dogs &amp; Cats.</h1>
-            <p>Choose the KOVU kit that fits your household. Every collar includes all 9 AI emotion models, cat breakaway or dog strap options, real-time mobile insights, waterproof durability, and our 30-day money-back guarantee.</p>
+            <p>Choose the KovuPet kit that fits your household. Every collar includes all 9 AI emotion models, cat breakaway or dog strap options, real-time mobile insights, waterproof durability, and our 30-day money-back guarantee.</p>
 
             <div style="font-weight: 700; color: #F2B33D; font-size: 0.95rem; margin-bottom: 12px;">
                 Jump straight to your kit:
             </div>
             <div class="anchor-pills">
-                <a href="#kovu-collar" class="anchor-pill">KOVU Smart Pet Collar</a>
+                <a href="#kovu-collar" class="anchor-pill">KovuPet Smart Pet Collar</a>
                 <a href="#kovu-pro-bundle" class="anchor-pill">Collar + 1-Year Pro AI</a>
                 <a href="#family-pack" class="anchor-pill">Dog &amp; Cat Multi-Pet Pack</a>
                 <a href="#clinic-bundle" class="anchor-pill">Vet &amp; Behaviourist Bundle</a>

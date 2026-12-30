@@ -17,10 +17,10 @@
                     <span class="eyebrow">9 EMOTIONS · 1 SMART COLLAR · DOGS &amp; CATS</span>
                     <h1>Every subtle signal, <span class="wavy">decoded</span> in real time.</h1>
                     <p class="hero-subheadline">From dog play bows to cat slow blinks and early stress cues.</p>
-                    <p>KOVU fuses 9-axis posture kinematics, movement cadence, and biometric heart-rate variability to classify 9 core canine and feline emotional states with 90%–95% confidence.</p>
+                    <p>KovuPet fuses 9-axis posture kinematics, movement cadence, and biometric heart-rate variability to classify 9 core canine and feline emotional states with 90%–95% confidence.</p>
 
                     <div class="btn-group">
-                        <a href="{{ route('collar') }}" class="btn btn--primary">Order KOVU Collar &rarr;</a>
+                        <a href="{{ route('collar') }}" class="btn btn--primary">Order KovuPet Collar &rarr;</a>
                         <a href="#all-emotions" class="btn btn--outline">Browse All 9 Emotions</a>
                     </div>
                 </div>
@@ -28,7 +28,7 @@
                 <div class="hero-visual" style="min-height: 360px;">
                     <div class="blob-peach"></div>
                     <div class="photo-frame" style="width: 92%; max-width: 440px; transform: rotate(1.5deg);">
-                        <img src="{{ asset('img/5807837047933309627.jpg') }}" alt="KOVU 9 Emotions Smart Collar Poster">
+                        <img src="{{ asset('img/5807837047933309627.jpg') }}" alt="KovuPet 9 Emotions Smart Collar Poster">
                     </div>
                 </div>
             </div>
@@ -39,8 +39,8 @@
     <section class="section section--tint center" id="all-emotions">
         <div class="container">
             <div class="center-narrow">
-                <span class="eyebrow">THE KOVU EMOTION SPECTRUM</span>
-                <h2>The 9 emotions KOVU recognizes.</h2>
+                <span class="eyebrow">THE KOVUPET EMOTION SPECTRUM</span>
+                <h2>The 9 emotions KovuPet recognizes.</h2>
                 <p>Each prediction comes with a live confidence percentage and practical tips tailored to your dog or cat's current state.</p>
             </div>
 
@@ -99,9 +99,9 @@
         <div class="container">
             <div class="cta-banner">
                 <h2>Ready to unlock all 9 emotions?</h2>
-                <p class="center-narrow" style="margin-bottom: 26px;">Every KOVU Smart Collar comes with our 30-day money-back guarantee and free mobile app.</p>
+                <p class="center-narrow" style="margin-bottom: 26px;">Every KovuPet Smart Collar comes with our 30-day money-back guarantee and free mobile app.</p>
                 <div class="btn-group btn-group--center">
-                    <a href="{{ route('collar') }}" class="btn btn--primary">Choose Your KOVU Kit &rarr;</a>
+                    <a href="{{ route('collar') }}" class="btn btn--primary">Choose Your KovuPet Kit &rarr;</a>
                     <a href="{{ route('faq') }}" class="btn btn--outline-white">Have Questions? Read FAQ</a>
                 </div>
             </div>

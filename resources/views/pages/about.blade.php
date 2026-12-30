@@ -15,9 +15,9 @@
             <div class="hero-grid">
                 <div>
                     <span class="eyebrow">OUR MISSION</span>
-                    <h1>We're <span class="wavy">KOVU</span> — giving every pet a voice through AI.</h1>
+                    <h1>We're <span class="wavy">KovuPet</span> — giving every pet a voice through AI.</h1>
                     <p class="hero-subheadline">Understand. Protect. Connect. Built for dogs &amp; cats.</p>
-                    <p>KOVU was founded by animal behaviourists, veterinary researchers, and AI engineers who believed pet parents shouldn't have to guess when their dog or cat is anxious, overwhelmed, or ready to play.</p>
+                    <p>KovuPet was founded by animal behaviourists, veterinary researchers, and AI engineers who believed pet parents shouldn't have to guess when their dog or cat is anxious, overwhelmed, or ready to play.</p>
 
                     <div class="badge-2x2">
                         <div class="mini-badge">
@@ -39,7 +39,7 @@
                     </div>
 
                     <div class="btn-group">
-                        <a href="{{ route('collar') }}" class="btn btn--primary">Explore KOVU Collar &rarr;</a>
+                        <a href="{{ route('collar') }}" class="btn btn--primary">Explore KovuPet Collar &rarr;</a>
                         <a href="{{ route('home') }}#reviews" class="btn btn--outline">Read Owner Stories</a>
                     </div>
 
@@ -52,7 +52,7 @@
                 <div class="circle-portrait-wrap">
                     <div class="blob-peach" style="width: 310px; height: 310px; top: 0; right: 20px;"></div>
                     <div class="circle-portrait">
-                        <img src="{{ asset('img/5807837047933309629.jpg') }}" alt="Walking with Golden Retriever wearing KOVU Smart Collar" style="object-position: 82% center;">
+                        <img src="{{ asset('img/5807837047933309629.jpg') }}" alt="Walking with Golden Retriever wearing KovuPet Smart Collar" style="object-position: 82% center;">
                     </div>
 
                     <div class="floating-pill floating-pill--top">
@@ -78,9 +78,9 @@
         <div class="container">
             <div class="quote-block">
                 <blockquote>
-                    "Dogs and cats never hide how they feel — they show it in every shift of weight, ear position, breath, and posture. We built KOVU so every loving pet parent can finally read those signals in real time."
+                    "Dogs and cats never hide how they feel — they show it in every shift of weight, ear position, breath, and posture. We built KovuPet so every loving pet parent can finally read those signals in real time."
                 </blockquote>
-                <cite>The KOVU Founding Team &mdash; Pet AI &amp; Ethology Lab</cite>
+                <cite>The KovuPet Founding Team &mdash; Pet AI &amp; Ethology Lab</cite>
             </div>
         </div>
     </section>
@@ -91,7 +91,7 @@
             <div class="center center-narrow">
                 <span class="eyebrow">OUR STORY</span>
                 <h2>From pet guesswork to real-time clarity.</h2>
-                <p>Every feature inside the KOVU Smart Collar was shaped by real dogs, real cats, shelters, and peer-reviewed behavioural science.</p>
+                <p>Every feature inside the KovuPet Smart Collar was shaped by real dogs, real cats, shelters, and peer-reviewed behavioural science.</p>
             </div>
 
             <div class="story-grid">
@@ -110,13 +110,13 @@
                 <article class="story-card">
                     <span class="story-tag">9 EMOTIONS</span>
                     <h3>Precision beyond simple step counts</h3>
-                    <p style="margin-bottom: 0;">Instead of vague "active vs. resting" bars, KOVU distinguishes subtle states like <em>Please</em>, <em>De-Stress</em>, <em>Alert</em>, <em>Defensive</em>, and <em>Needs Space</em> at 90%–95% confidence.</p>
+                    <p style="margin-bottom: 0;">Instead of vague "active vs. resting" bars, KovuPet distinguishes subtle states like <em>Please</em>, <em>De-Stress</em>, <em>Alert</em>, <em>Defensive</em>, and <em>Needs Space</em> at 90%–95% confidence.</p>
                 </article>
 
                 <article class="story-card">
                     <span class="story-tag">SCIENCE-LED</span>
                     <h3>Zero aversive hardware — ever</h3>
-                    <p style="margin-bottom: 0;">KOVU is 100% passive and humane, with a breakaway safety clasp option for cats. No shocks, no buzzes — just gentle, feather-light sensing designed to deepen trust with your pet.</p>
+                    <p style="margin-bottom: 0;">KovuPet is 100% passive and humane, with a breakaway safety clasp option for cats. No shocks, no buzzes — just gentle, feather-light sensing designed to deepen trust with your pet.</p>
                 </article>
             </div>
         </div>
@@ -126,7 +126,7 @@
     <section class="section">
         <div class="container">
             <div class="center center-narrow">
-                <span class="eyebrow">WHO SHAPED KOVU</span>
+                <span class="eyebrow">WHO SHAPED KOVUPET</span>
                 <h2>Guided by veterinary &amp; AI leaders.</h2>
                 <p>Our models are continuously validated by board-certified clinicians, positive trainers, and machine-learning scientists.</p>
             </div>
@@ -213,7 +213,7 @@
             <div class="gallery-grid" style="margin-bottom: 56px;">
                 <figure class="gallery-card" style="margin: 0;">
                     <div class="gallery-card__media">
-                        <img src="{{ asset('images/kovu-dog-cat.jpg') }}" alt="Dog and Cat wearing KOVU Smart Pet Collars" onerror="this.src='{{ asset('img/5807837047933309630.jpg') }}'">
+                        <img src="{{ asset('images/kovu-dog-cat.jpg') }}" alt="Dog and Cat wearing KovuPet Smart Pet Collars" onerror="this.src='{{ asset('img/5807837047933309630.jpg') }}'">
                     </div>
                     <figcaption class="gallery-card__caption">
                         <strong>Built for Dogs &amp; Cats</strong>
@@ -222,7 +222,7 @@
                 </figure>
                 <figure class="gallery-card" style="margin: 0;">
                     <div class="gallery-card__media">
-                        <img src="{{ asset('images/kovu-cat.jpg') }}" alt="Cat wearing KOVU Smart Pet Collar" onerror="this.src='{{ asset('img/5807837047933309628.jpg') }}'">
+                        <img src="{{ asset('images/kovu-cat.jpg') }}" alt="Cat wearing KovuPet Smart Pet Collar" onerror="this.src='{{ asset('img/5807837047933309628.jpg') }}'">
                     </div>
                     <figcaption class="gallery-card__caption">
                         <strong>Feline-Safe Precision</strong>
@@ -231,7 +231,7 @@
                 </figure>
                 <figure class="gallery-card" style="margin: 0;">
                     <div class="gallery-card__media">
-                        <img src="{{ asset('img/5807837047933309626.jpg') }}" alt="KOVU App Wellness Tracking">
+                        <img src="{{ asset('img/5807837047933309626.jpg') }}" alt="KovuPet App Wellness Tracking">
                     </div>
                     <figcaption class="gallery-card__caption">
                         <strong>Connected Everyday Care</strong>
@@ -242,9 +242,9 @@
 
             <div class="cta-banner">
                 <h2>Ready to hear what your dog or cat is telling you?</h2>
-                <p class="center-narrow" style="margin-bottom: 28px;">Try KOVU risk-free for 30 days and experience real-time emotional clarity for your pets.</p>
+                <p class="center-narrow" style="margin-bottom: 28px;">Try KovuPet risk-free for 30 days and experience real-time emotional clarity for your pets.</p>
                 <div class="btn-group btn-group--center">
-                    <a href="{{ route('collar') }}" class="btn btn--primary">Explore KOVU Kits &rarr;</a>
+                    <a href="{{ route('collar') }}" class="btn btn--primary">Explore KovuPet Kits &rarr;</a>
                     <a href="{{ route('contact') }}" class="btn btn--outline-white">Contact Our Team</a>
                 </div>
             </div>

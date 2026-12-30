@@ -12,7 +12,9 @@ class KovuPagesTest extends TestCase
             $response = $this->get($uri);
             $response->assertStatus(200);
             $response->assertSee('+44 7301546119');
-            $response->assertSee('kovu_005');
+            $response->assertSee('kovupet_005');
+            $response->assertDontSee('kovu_005');
+            $response->assertDontSee('KOVU ');
             $response->assertDontSee('$199');
             $response->assertDontSee('$279');
         }
@@ -50,7 +52,7 @@ class KovuPagesTest extends TestCase
             'name' => 'Sam',
             'email' => 'sam@example.com',
             'topic' => 'Dog & Cat Collar Sizing Help',
-            'message' => 'Hi KOVU, I have both a tabby cat and a golden retriever.',
+            'message' => 'Hi KovuPet, I have both a tabby cat and a golden retriever.',
         ]);
 
         $response->assertRedirect();

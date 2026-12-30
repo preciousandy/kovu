@@ -51,7 +51,7 @@
                     </a>
                     <div class="nav-dropdown">
                         <a href="{{ route('collar') }}">All Pet Collar Kits</a>
-                        <a href="{{ route('collar') }}#kovu-collar">KOVU Smart Pet Collar</a>
+                        <a href="{{ route('collar') }}#kovu-collar">KovuPet Smart Pet Collar</a>
                         <a href="{{ route('collar') }}#kovu-pro-bundle">Collar + 1-Year Pro AI</a>
                         <a href="{{ route('collar') }}#family-pack">Dog &amp; Cat Multi-Pet Pack</a>
                         <a href="{{ route('collar') }}#clinic-bundle">Vet &amp; Behaviourist Bundle</a>
@@ -73,7 +73,7 @@
                         <a href="{{ route('about') }}">Our Story &amp; Science</a>
                         <a href="{{ route('faq') }}">Frequently Asked Questions</a>
                         <a href="{{ route('home') }}#reviews">Owner Testimonials</a>
-                        <a href="{{ route('contact') }}">Contact KOVU</a>
+                        <a href="{{ route('contact') }}">Contact KovuPet</a>
                     </div>
                 </div>
 
@@ -85,7 +85,7 @@
             </nav>
 
             <div class="header-actions">
-                <a href="{{ route('collar') }}" class="btn btn--primary btn--sm">Order KOVU</a>
+                <a href="{{ route('collar') }}" class="btn btn--primary btn--sm">Order KovuPet</a>
                 <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                 </button>
@@ -98,11 +98,11 @@
         <a href="{{ route('home') }}">Home</a>
         <a href="{{ route('collar') }}">Smart Collar Kits</a>
         <a href="{{ route('emotions') }}">9 Decoded Emotions</a>
-        <a href="{{ route('about') }}">About KOVU</a>
+        <a href="{{ route('about') }}">About KovuPet</a>
         <a href="{{ route('faq') }}">Frequently Asked Questions</a>
         <a href="{{ route('contact') }}">Contact Us</a>
         <div style="margin-top: 18px;">
-            <a href="{{ route('collar') }}" class="btn btn--primary" style="width: 100%; border: none; color: #fff;">Order KOVU Collar &rarr;</a>
+            <a href="{{ route('collar') }}" class="btn btn--primary" style="width: 100%; border: none; color: #fff;">Order KovuPet Collar &rarr;</a>
         </div>
     </div>
 
@@ -123,13 +123,13 @@
                         AI that cares — decoding your pet's body language (especially dogs &amp; cats) across 9 real-time emotions to protect their well-being.
                     </p>
                     <div class="social-row">
-                        <a href="https://instagram.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Instagram (@kovupet_005)" title="Instagram: @kovupet_005">
+                        <a href="https://instagram.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KovuPet Instagram (@kovupet_005)" title="Instagram: @kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
                         </a>
-                        <a href="https://www.tiktok.com/@kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU TikTok (@kovupet_005)" title="TikTok: @kovupet_005">
+                        <a href="https://www.tiktok.com/@kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KovuPet TikTok (@kovupet_005)" title="TikTok: @kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.19 8.19 0 0 0 4.76 1.52V6.83a4.84 4.84 0 0 1-1-.14z"/></svg>
                         </a>
-                        <a href="https://facebook.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KOVU Facebook (kovupet_005)" title="Facebook: kovupet_005">
+                        <a href="https://facebook.com/kovupet_005" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="KovuPet Facebook (kovupet_005)" title="Facebook: kovupet_005">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
                         </a>
                     </div>
@@ -138,14 +138,14 @@
                 <div class="footer-col">
                     <h4>Explore</h4>
                     <ul>
-                        <li><a href="{{ route('collar') }}">KOVU Smart Collar</a></li>
+                        <li><a href="{{ route('collar') }}">KovuPet Smart Collar</a></li>
                         <li><a href="{{ route('emotions') }}">9 Decoded Emotions</a></li>
                         <li><a href="{{ route('home') }}#free-guide">Free Pet Body Language Guide</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>About KOVU</h4>
+                    <h4>About KovuPet</h4>
                     <ul>
                         <li><a href="{{ route('about') }}">Our Story &amp; Science</a></li>
                         <li><a href="{{ route('home') }}#reviews">Customer Stories</a></li>
@@ -160,7 +160,7 @@
                         <li><a href="mailto:info@kovupet.com">info@kovupet.com</a></li>
                         <li><a href="tel:+447301546119">+44 7301546119</a></li>
                         <li><a href="https://instagram.com/kovupet_005" target="_blank" rel="noopener noreferrer">Instagram: @kovupet_005</a></li>
-                        <li><a href="https://www.tiktok.com/@kovupet_005" target="_blank" rel="noopener noreferrer">TikTok: @Kovupet_005</a></li>
+                        <li><a href="https://www.tiktok.com/@kovupet_005" target="_blank" rel="noopener noreferrer">TikTok: @kovupet_005</a></li>
                         <li><a href="https://facebook.com/kovupet_005" target="_blank" rel="noopener noreferrer">Facebook: kovupet_005</a></li>
                         <li style="color: #F2B33D; font-weight: 700; font-size: 0.9rem;">kovupet.com</li>
                     </ul>
