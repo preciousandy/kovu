@@ -15,6 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('css/kovu.css') }}?v={{ filemtime(public_path('css/kovu.css')) }}">
+    <link rel="stylesheet" href="{{ asset('css/shop.css') }}?v={{ filemtime(public_path('css/shop.css')) }}">
     <style>
         /* Critical inline styles so preloader & logos never render unstyled even under aggressive CDN caching */
         .kovu-preloader{position:fixed;inset:0;z-index:9999;background:#1B2430;display:flex;align-items:center;justify-content:center;padding:24px;opacity:1;visibility:visible;transition:opacity .55s cubic-bezier(.22,1,.36,1),visibility .55s cubic-bezier(.22,1,.36,1),transform .55s cubic-bezier(.22,1,.36,1)}
@@ -44,6 +45,12 @@
             </a>
 
             <nav class="main-nav" aria-label="Main Navigation">
+                <div class="nav-item">
+                    <a href="{{ route('shop.index') }}" class="nav-link {{ request()->routeIs('shop.*', 'cart.*', 'checkout.*') ? 'is-active' : '' }}">
+                        Shop
+                    </a>
+                </div>
+
                 <div class="nav-item">
                     <a href="{{ route('collar') }}" class="nav-link {{ request()->routeIs('collar') ? 'is-active' : '' }}">
                         Smart Collar
@@ -84,8 +91,13 @@
                 </div>
             </nav>
 
+            @php $headerCartCount = collect(session('kovupet_cart', []))->sum('quantity'); @endphp
             <div class="header-actions">
-                <a href="{{ route('collar') }}" class="btn btn--primary btn--sm">Order KovuPet</a>
+                <a href="{{ route('cart.index') }}" class="header-cart-btn {{ request()->routeIs('shop.index') ? 'js-open-cart-drawer' : '' }}" aria-label="Shopping Cart">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="header-cart-badge js-cart-count">{{ $headerCartCount }}</span>
+                </a>
+                <a href="{{ route('shop.index') }}" class="btn btn--primary btn--sm">Order KovuPet</a>
                 <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                 </button>
@@ -96,6 +108,8 @@
     {{-- Mobile Drawer --}}
     <div class="mobile-drawer" id="mobileDrawer">
         <a href="{{ route('home') }}">Home</a>
+        <a href="{{ route('shop.index') }}">Shop KovuPet</a>
+        <a href="{{ route('cart.index') }}">Shopping Cart ({{ $headerCartCount }})</a>
         <a href="{{ route('collar') }}">Smart Collar Kits</a>
         <a href="{{ route('emotions') }}">9 Decoded Emotions</a>
         <a href="{{ route('about') }}">About KovuPet</a>
@@ -138,6 +152,7 @@
                 <div class="footer-col">
                     <h4>Explore</h4>
                     <ul>
+                        <li><a href="{{ route('shop.index') }}">Shop KovuPet Devices</a></li>
                         <li><a href="{{ route('collar') }}">KovuPet Smart Collar</a></li>
                         <li><a href="{{ route('emotions') }}">9 Decoded Emotions</a></li>
                         <li><a href="{{ route('home') }}#free-guide">Free Pet Body Language Guide</a></li>
