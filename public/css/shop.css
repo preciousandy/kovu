@@ -371,18 +371,151 @@
   aspect-ratio: 4 / 3.6;
   background: var(--bm-subtle);
   overflow: hidden;
+  perspective: 900px;
 }
 
-.bm-card__media img {
+.bm-media-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.bm-card__media img,
+.bm-pdp-image img,
+.bm-related-card__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.35s ease;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
+  will-change: transform, filter;
 }
 
-.bm-card:hover .bm-card__media img {
-  transform: scale(1.04);
+.bm-related-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.9;
+  overflow: hidden;
+  background: var(--bm-subtle);
+  perspective: 900px;
+}
+
+/* Glossy light-sweep sheen on hover */
+.bm-media-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 48%,
+    rgba(245, 158, 11, 0.14) 54%,
+    transparent 76%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bm-card:hover .bm-media-sheen,
+.bm-pdp-image:hover .bm-media-sheen,
+.bm-related-card:hover .bm-media-sheen {
+  transform: translateX(130%);
+}
+
+/* Continuous gentle floating pan-and-tilt motion while hovered */
+@keyframes bmCollarFloatMove {
+  0% {
+    transform: translate3d(0px, 0px, 0) scale(1.06) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(6px, -6px, 0) scale(1.10) rotate(1.2deg);
+  }
+  50% {
+    transform: translate3d(-4px, -9px, 0) scale(1.12) rotate(-1.0deg);
+  }
+  75% {
+    transform: translate3d(-6px, -4px, 0) scale(1.09) rotate(0.8deg);
+  }
+  100% {
+    transform: translate3d(0px, 0px, 0) scale(1.06) rotate(0deg);
+  }
+}
+
+.bm-card:hover .bm-media-stage,
+.bm-pdp-image:hover .bm-media-stage,
+.bm-related-card:hover .bm-media-stage {
+  animation: bmCollarFloatMove 4.2s ease-in-out infinite;
+}
+
+/* 9 Distinct Product Views & Photographic Styles of the KovuPet Collar */
+.bm-style-1 .bm-media-img {
+  object-position: 50% 52%;
+  transform: scale(1.02);
+  filter: contrast(1.03) saturate(1.04);
+}
+
+.bm-style-2 .bm-media-img {
+  object-position: 52% 48%;
+  transform: scaleX(-1) scale(1.12);
+  filter: brightness(1.06) contrast(0.98) saturate(0.96);
+}
+
+.bm-style-3 .bm-media-img {
+  object-position: 50% 64%;
+  transform: scale(1.36);
+  filter: contrast(1.16) saturate(1.24) brightness(0.95);
+}
+
+.bm-style-4 .bm-media-img {
+  object-position: 44% 50%;
+  transform: scale(1.14) rotate(-2.5deg);
+  filter: sepia(0.14) saturate(1.22) brightness(1.03) contrast(1.05);
+}
+
+.bm-style-5 .bm-media-img {
+  object-position: 50% 45%;
+  transform: scale(1.08);
+  filter: saturate(0.74) contrast(1.12) brightness(1.04) hue-rotate(-6deg);
+}
+
+.bm-style-6 .bm-media-img {
+  object-position: 48% 30%;
+  transform: scale(1.34) rotate(2deg);
+  filter: contrast(1.14) saturate(1.10) brightness(0.98);
+}
+
+.bm-style-7 .bm-media-img {
+  object-position: 56% 58%;
+  transform: scaleX(-1) scale(1.22) rotate(-1.5deg);
+  filter: brightness(1.10) saturate(0.92) contrast(0.96);
+}
+
+.bm-style-8 .bm-media-img {
+  object-position: 50% 60%;
+  transform: scale(1.26);
+  filter: brightness(0.84) contrast(1.26) saturate(1.32);
+}
+
+.bm-style-9 .bm-media-img {
+  object-position: 54% 62%;
+  transform: scaleX(-1) scale(1.38) rotate(2.2deg);
+  filter: contrast(1.12) saturate(1.28) sepia(0.10);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bm-card:hover .bm-media-stage,
+  .bm-pdp-image:hover .bm-media-stage,
+  .bm-related-card:hover .bm-media-stage {
+    animation: none !important;
+  }
+  .bm-media-sheen {
+    display: none;
+  }
 }
 
 .bm-card__wish {

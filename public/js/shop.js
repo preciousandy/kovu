@@ -114,8 +114,14 @@
         if (!product || !qvModal || !backdrop) return;
         closeDrawer();
 
-        document.getElementById('qvImage').src = product.image;
-        document.getElementById('qvImage').alt = product.name;
+        const qvImg = document.getElementById('qvImage');
+        qvImg.src = product.image;
+        qvImg.alt = product.name;
+        const qvWrap = qvImg.parentElement;
+        if (qvWrap) {
+            qvWrap.className = 'bm-media-stage ' + (product.view_style || 'bm-style-1');
+            qvImg.className = 'bm-media-img';
+        }
         document.getElementById('qvCategory').textContent = product.category + ' · ' + product.pet_type;
         document.getElementById('qvTitle').textContent = product.name;
         document.getElementById('qvRating').innerHTML =
@@ -395,6 +401,31 @@
                 renderDrawer(json.cart);
             }
         }
+    });
+
+    // Interactive 3D mouse-tracking parallax movement on product images
+    document.querySelectorAll('.js-parallax-media').forEach((media) => {
+        const img = media.querySelector('.bm-media-img');
+        if (!img) return;
+        const baseTransform = window.getComputedStyle(img).transform;
+
+        media.addEventListener('mousemove', (e) => {
+            const rect = media.getBoundingClientRect();
+            const nx = (e.clientX - rect.left) / rect.width - 0.5;
+            const ny = (e.clientY - rect.top) / rect.height - 0.5;
+            const moveX = (-nx * 14).toFixed(2);
+            const moveY = (-ny * 12).toFixed(2);
+            const rotY = (nx * 8).toFixed(2);
+            const rotX = (-ny * 7).toFixed(2);
+            media.style.setProperty('--bm-tilt', `rotateX(${rotX}deg) rotateY(${rotY}deg)`);
+            img.style.transition = 'transform 0.14s ease-out, filter 0.35s ease';
+            img.style.transform = `${baseTransform !== 'none' ? baseTransform : ''} translate3d(${moveX}px, ${moveY}px, 0) scale(1.06)`;
+        });
+
+        media.addEventListener('mouseleave', () => {
+            img.style.transition = 'transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease';
+            img.style.transform = '';
+        });
     });
 
     // Initial mini-cart render

@@ -98,9 +98,10 @@
                     data-saved="{{ $isSaved ? '1' : '0' }}"
                     style="{{ $initiallyVisible ? '' : 'display:none;' }}"
                 >
-                    <div class="bm-card__media">
-                        <a href="{{ route('shop.product', $product['slug']) }}" aria-label="{{ $product['name'] }}">
-                            <img src="{{ asset(ltrim($product['image'], '/')) }}" alt="{{ $product['name'] }}" onerror="this.src='{{ asset('images/kovu-poster.jpg') }}'">
+                    <div class="bm-card__media js-parallax-media {{ $product['view_style'] ?? 'bm-style-1' }}">
+                        <a href="{{ route('shop.product', $product['slug']) }}" class="bm-media-stage" aria-label="{{ $product['name'] }}">
+                            <img src="{{ asset(ltrim($product['image'], '/')) }}" alt="{{ $product['name'] }}" class="bm-media-img" onerror="this.src='{{ asset('images/kovu-collar-product.jpg') }}'">
+                            <span class="bm-media-sheen" aria-hidden="true"></span>
                         </a>
 
                         <button

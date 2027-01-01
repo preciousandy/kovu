@@ -13,8 +13,11 @@
 
         {{-- 2-COLUMN BLOOM PRODUCT DETAIL SPLIT --}}
         <div class="bm-pdp-grid">
-            <div class="bm-pdp-image">
-                <img src="{{ asset(ltrim($product['image'], '/')) }}" alt="{{ $product['name'] }}" onerror="this.src='{{ asset('images/kovu-poster.jpg') }}'">
+            <div class="bm-pdp-image js-parallax-media {{ $product['view_style'] ?? 'bm-style-1' }}">
+                <div class="bm-media-stage">
+                    <img src="{{ asset(ltrim($product['image'], '/')) }}" alt="{{ $product['name'] }}" class="bm-media-img" onerror="this.src='{{ asset('images/kovu-collar-product.jpg') }}'">
+                    <span class="bm-media-sheen" aria-hidden="true"></span>
+                </div>
             </div>
 
             <div>
@@ -150,7 +153,12 @@
         <div class="bm-related-grid">
             @foreach($related as $rel)
                 <a href="{{ route('shop.product', $rel['slug']) }}" class="bm-related-card">
-                    <img src="{{ asset(ltrim($rel['image'], '/')) }}" alt="{{ $rel['name'] }}" onerror="this.src='{{ asset('images/kovu-poster.jpg') }}'">
+                    <div class="bm-related-card__media js-parallax-media {{ $rel['view_style'] ?? 'bm-style-1' }}">
+                        <div class="bm-media-stage">
+                            <img src="{{ asset(ltrim($rel['image'], '/')) }}" alt="{{ $rel['name'] }}" class="bm-media-img" onerror="this.src='{{ asset('images/kovu-collar-product.jpg') }}'">
+                            <span class="bm-media-sheen" aria-hidden="true"></span>
+                        </div>
+                    </div>
                     <div class="bm-related-card__body">
                         <div class="bm-related-card__title">{{ $rel['name'] }}</div>
                         <div class="bm-related-card__price">${{ number_format($rel['price'], 2) }}</div>
